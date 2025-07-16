@@ -1,8 +1,8 @@
-Welcome to the KelsonCraft-NeoForge wiki.
+# Welcome to the KelsonCraft-NeoForge wiki.
 
 Here is a list of mods for my Custom NeoForge mod pack, running 1.21.1.
 
-This should be a full and complete list, I'm quite sure I got all the urls right.
+This should be a full and complete list, I'm quite sure I got all the urls right, I may move this page in the future to another wiki page, for now I'll just leave it on the Home page.
 
 I did not create any mods in this pack besides some of the KubeJS addons and a couple data packs I may work on in the future.
 
