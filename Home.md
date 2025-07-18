@@ -61,6 +61,7 @@ List of mods
 * [Creative Core](https://modrinth.com/mod/creativecore)
 * [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders)
 * [Cucumber Library](https://modrinth.com/mod/cucumber)
+* [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)
 * [CullLeaves](https://modrinth.com/mod/cull-leaves)
 
 ---
