@@ -2,7 +2,15 @@
 
 Here is a list of mods for my Custom NeoForge mod pack, running 1.21.1.
 
+This wiki will be mirrored to the wiki page on my website
+* [https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack](https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack)
+
 This should be a full and complete list, I'm quite sure I got all the urls right, I may move this page in the future to another wiki page, for now I'll just leave it on the Home page.
+
+I will be updating and changing this pack up, so this list will be changed and is incomplete currently.
+There are a few mods I have removed, and a few that have replaced others, with quite a few new mods. There has been a lot of changes to the test mod pack.
+
+This new mod pack is somewhat inspired by the [All the Mods 10 - ATM10](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10) modpack.
 
 I did not create any mods in this pack besides some of the KubeJS addons and a couple data packs I may work on in the future.
 
