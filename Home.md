@@ -1,9 +1,11 @@
 # Welcome to the KelsonCraft-NeoForge wiki.
-
-Here is a list of mods for my Custom NeoForge mod pack, running 1.21.1.
-
 This wiki will be mirrored to the wiki page on my website
 * [https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack](https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack)
+
+---
+
+# Mod list
+Here is a list of mods for my Custom NeoForge mod pack, running 1.21.1.
 
 This should be a full and complete list, I'm quite sure I got all the urls right, I may move this page in the future to another wiki page, for now I'll just leave it on the Home page.
 
