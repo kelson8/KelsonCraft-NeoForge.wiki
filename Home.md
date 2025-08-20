@@ -49,6 +49,7 @@ List of mods
 
 ---
 
+* [CFM Refurbished: Watt About Power?](https://www.curseforge.com/minecraft/mc-mods/cfm-wap) - Adds power support from other mods for Mr Cray Fish.
 * [Chance Cubes](https://modrinth.com/mod/chance-cubes)
 * [Chat Heads](https://modrinth.com/mod/chat-heads)
 * [Chat Notify](https://modrinth.com/mod/chatnotify)
