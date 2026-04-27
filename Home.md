@@ -7,7 +7,7 @@ This wiki will be mirrored to the wiki page on my website
 # Mod list
 Here is a list of mods for my Custom NeoForge mod pack, running 1.21.1.
 
-This should be a full and complete list, I'm quite sure I got all the urls right, I may move this page in the future to another wiki page, for now I'll just leave it on the Home page.
+This is a full and complete mod list, generated with Prism Launcher, I may move this page in the future to another wiki page, for now I'll just leave it on the Home page.
 
 I will be updating and changing this pack up, so this list will be changed and is incomplete currently.
 There are a few mods I have removed, and a few that have replaced others, with quite a few new mods. There has been a lot of changes to the test mod pack.
@@ -28,304 +28,332 @@ List of mods
   I used the "export modlist" feature in Prism Launcher to generate this, this would've helped out so much before.
 I have no idea how I missed that feature.
 
-- [3d\-Skin\-Layers](https://www.curseforge.com/projects/521480) [1\.9\.2] by tr7zw (skinlayers3d\-neoforge\-1\.9\.2\-mc1\.21\.1\.jar)
-- [AE Omni Cells](https://modrinth.com/mod/RYE1pYyr) [1\.1\.2] by Frostbite\(Code\), MHanHanBing\(Art\) (ae2omnicells\-1\.21\.1\-neoforge\-1\.1\.2\.jar)
-- [AE2WTLib](https://modrinth.com/mod/pNabrMMw) [19\.4\.1] by mari\_023, Ridanisaurus (ae2wtlib\-19\.4\.1\.jar)
-- [Additional Lights](https://www.curseforge.com/projects/384991) [2\.1\.10] by mgen256 (additional\_lights\-neoforge\-1\.21\-2\.1\.10\.jar)
-- [Advanced Backups](https://modrinth.com/mod/Jrmoreqs) [3\.7\.1] by Heather White (AdvancedBackups\-neoforge\-1\.21\-3\.7\.1\.jar)
-- [Advanced Peripherals](https://modrinth.com/mod/SOw6jD6x) [0\.7\.61b] by Srendi (AdvancedPeripherals\-1\.21\.1\-0\.7\.61b\.jar)
-- [Alarms](https://www.curseforge.com/projects/419734) [4\.1] by Orvan (orva\_alarms\-4\.1\-neoforge\-1\.21\.1\.jar)
-- [All The Leaks](https://www.curseforge.com/projects/1091339) [1\.1\.4\+1\.21\.1\-neoforge] by Uncandango (alltheleaks\-1\.1\.4\+1\.21\.1\-neoforge\.jar)
-- [AllTheCompressed](https://www.curseforge.com/projects/514045) [4\.4\.0] by Pdiddy973 (allthecompressed\-1\.21\.1\-4\.4\.0\.jar)
-- [AmbientEnvironment](https://www.curseforge.com/projects/320163) [18\.0\.0\.2] by Jaredlll08 (AmbientEnvironment\-neoforge\-1\.21\.1\-18\.0\.0\.2\.jar)
-- [AmbientSounds](https://www.curseforge.com/projects/254284) [6\.3\.1] by CreativeMD, AriaFreeze (AmbientSounds\_NEOFORGE\_v6\.3\.1\_mc1\.21\.1\.jar)
-- [Angry Mobs](https://www.curseforge.com/projects/430225) [7\.0\.0] by Mrbysco, ShyNieke (AngryMobs\-1\.21\-7\.0\.0\.jar)
-- [AppleSkin](https://www.curseforge.com/projects/248787) [3\.0\.7\+mc1\.21] by squeek (appleskin\-neoforge\-mc1\.21\-3\.0\.7\.jar)
-- [Applied Energistics 2](https://modrinth.com/mod/XxWD5pD3) [19\.2\.17] by Team AppliedEnergistics (appliedenergistics2\-19\.2\.17\.jar)
-- [Aquaculture 2](https://www.curseforge.com/projects/60028) [2\.7\.16] by Shadowclaimer, Girafi (Aquaculture\-1\.21\.1\-2\.7\.16\.jar)
-- [Aquaculture Delight](https://www.curseforge.com/projects/961988) [1\.1\.0] by NoCube (aquaculturedelight\-1\.2\.0\-neoforge\-1\.21\.1\.jar)
-- [Architectury](https://www.curseforge.com/projects/419699) [13\.0\.8] by shedaniel (architectury\-13\.0\.8\-neoforge\.jar)
-- [Assembly Line](https://www.curseforge.com/projects/404360) [0\.8\.0\-1] by aurilisdev, skip999 (assemblyline\-1\.21\.1\-0\.8\.0\-1\.jar)
-- [Athena](https://www.curseforge.com/projects/841890) [4\.0\.2] by ThatGravyBoat (athena\-neoforge\-1\.21\-4\.0\.2\.jar)
-- [Bad Packets](https://www.curseforge.com/projects/615134) [0\.8\.2] by deirn (badpackets\-neo\-0\.8\.2\.jar)
-- [BadOptimizations](https://www.curseforge.com/projects/949555) [2\.4\.0] by Thosea (BadOptimizations\-2\.4\.0\-1\.21\.1\.jar)
-- [Ballistix](https://www.curseforge.com/projects/443915) [1\.0\.0\-2] by aurilisdev, skip999 (ballistix\-1\.21\.1\-1\.0\.0\-2\.jar)
-- [Balm](https://www.curseforge.com/projects/531761) [21\.0\.56] by BlayTheNinth (balm\-neoforge\-1\.21\.1\-21\.0\.56\.jar)
-- [Better Advancements](https://www.curseforge.com/projects/272515) [0\.4\.3\.21] by way2muchnoise (BetterAdvancements\-NeoForge\-1\.21\.1\-0\.4\.3\.21\.jar)
-- [Better Animations Collection](https://www.curseforge.com/projects/323976) [21\.1\.1] by KodaichiZero, Fuzs (BetterAnimationsCollection\-v21\.1\.1\-1\.21\.1\-NeoForge\.jar)
-- [Better Compatibility Checker](https://www.curseforge.com/projects/551894) [21\.1\.7] by Gaz\(Gaz492\) (bcc\-21\.1\.7\+mc1\.21\.1\.jar)
-- [Better Ping Display](https://modrinth.com/mod/ZvaHbwoZ) [1\.1] by Quintinity (BetterPingDisplay\-1\.21\.1\-1\.1\.jar)
-- [BetterF3](https://modrinth.com/mod/8shC1gFX) [11\.0\.3] by TreyRuffy and cominixo (BetterF3\-11\.0\.3\-NeoForge\-1\.21\.1\.jar)
-- [BetterThanMending](https://modrinth.com/mod/Lvv4SHrK) [2\.2\.0] by Legobmw99 (BetterThanMending\-2\.2\.0\.jar)
-- [Bigger AE2](https://modrinth.com/mod/tHmKhHkk) [1\.4\.8] by DancingSnow (bigger\_ae2\-1\.21\.1\-1\.4\.8\.jar)
-- [Blastcraft](https://www.curseforge.com/projects/405322) [0\.6\.0\-1] by aurilisdev (blastcraft\-1\.21\.1\-0\.6\.0\-1\.jar)
-- [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) [21\.1\.81] by Darkhax (bookshelf\-neoforge\-1\.21\.1\-21\.1\.81\.jar)
-- [BotanyPots](https://modrinth.com/mod/U6BUTZ7K) [21\.1\.41] by Darkhax (botanypots\-neoforge\-1\.21\.1\-21\.1\.41\.jar)
-- [BotanyTrees](https://modrinth.com/mod/mvs7RoIW) [21\.1\.3] by Darkhax (botanytrees\-neoforge\-1\.21\.1\-21\.1\.3\.jar)
-- [CC: BallistiX](https://modrinth.com/mod/ArDio8kc) [1\.21\.1\-1\.6\.1] by Thorium, Presti (ccbx\-1\.21\.1\-1\.6\.1\.jar)
-- [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) [1\.117\.1] by Daniel Ratcliffe, Aaron Mills, SquidDev (cc\-tweaked\-1\.21\.1\-forge\-1\.117\.1\.jar)
-- [CC:C Bridge](https://www.curseforge.com/projects/656214) [1\.7\.2] by Sammy L\. Koch (cccbridge\-mc1\.21\.1\-v1\.7\.2\-neoforge\.jar)
-- [CCSecureBoot](https://modrinth.com/mod/8S3qbPSr) [1\.0\.2] by JackMacWindows (CCSecureBoot\-1\.0\.2\-neoforge\-1\.21\.1\.jar)
-- [Cable Tiers](https://modrinth.com/mod/UsLNxQgK) [1\.21\.1\-0\.6\.11] by Ultramega (cabletiers\-neoforge\-1\.21\.1\-0\.6\.11\.jar)
-- [Chat Heads](https://modrinth.com/mod/Wb5oqrBJ) [0\.15\.1] by dzwdz, Fourmisain (chat\_heads\-0\.15\.1\-neoforge\-1\.21\.jar)
-- [ChatNotify](https://modrinth.com/mod/Iudurxl8) [2\.6\.6\+1\.21\.1] by NotRyken (chatnotify\-neoforge\-2\.6\.6\+1\.21\.1\.jar)
-- [Chemical Science](https://www.curseforge.com/projects/1062574) [1\.21\.1\-3\.0\.5] by Roi Pasteque (chemicalscience\-1\.21\.1\-3\.0\.5\.jar)
-- [Chipped](https://www.curseforge.com/projects/456956) [4\.0\.2] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat (chipped\-neoforge\-1\.21\.1\-4\.0\.2\.jar)
-- [ChoiceTheorem's Overhauled Village](https://www.curseforge.com/projects/623908) [3\.6\.0] by ChoiceTheorem (\[neoforge\]ctov\-3\.6\.0b\.jar)
-- [Chunky](https://www.curseforge.com/projects/485681) [1\.4\.23] by pop4959 (Chunky\-NeoForge\-1\.4\.23\.jar)
-- [Classic Peripherals](https://modrinth.com/mod/F0AMrDjl) [0\.3\.1] by AlexDevs (classicperipherals\-0\.3\.1\-neoforge\-1\.21\.1\.jar)
-- [Cloth Config v15 API](https://www.curseforge.com/projects/348521) [15\.0\.140] by shedaniel (cloth\-config\-15\.0\.140\-neoforge\.jar)
-- [Clumps](https://www.curseforge.com/projects/256717) [19\.0\.0\.1] by Jared (Clumps\-neoforge\-1\.21\.1\-19\.0\.0\.1\.jar)
-- [Collective](https://modrinth.com/mod/e0M1UDsY) [8\.17] by Rick South (collective\-1\.21\.1\-8\.17\.jar)
-- [Configured](https://www.curseforge.com/projects/457570) [2\.6\.3] by MrCrayfish (configured\-neoforge\-1\.21\.1\-2\.6\.3\.jar)
-- [Controllable](https://www.curseforge.com/projects/317269) [0\.25\.4] by MrCrayfish (controllable\-neoforge\-1\.21\.1\-0\.25\.4\.jar)
-- [Controlling](https://modrinth.com/mod/xv94TkTM) [19\.0\.5] by Jaredlll08 (Controlling\-neoforge\-1\.21\.1\-19\.0\.5\.jar)
-- [Cooking for Blockheads](https://modrinth.com/mod/vJnhuDde) [21\.1\.20] by BlayTheNinth (cookingforblockheads\-neoforge\-1\.21\.1\-21\.1\.20\.jar)
-- [CoroUtil](https://www.curseforge.com/projects/237749) [1\.21\.0\-1\.3\.8] by Corosus (coroutil\-neoforge\-1\.21\.0\-1\.3\.8\.jar)
-- [Crash Assistant](https://modrinth.com/mod/ix1qq8Ux) [1\.11\.8] by KostromDan (CrashAssistant\-neoforge\-1\.20\.6\-1\.21\.4\-1\.11\.8\.jar)
-- [Crash Utilities](https://www.curseforge.com/projects/371813) [9\.0\.4] by Darkere (crashutilities\-9\.0\.4\.jar)
-- [Create](https://modrinth.com/mod/LNytGWDc) [6\.0\.9] by simibubi (create\-1\.21\.1\-6\.0\.9\.jar)
-- [Create Crafts & Additions](https://modrinth.com/mod/kU1G12Nn) [1\.5\.10] by MRH0 (createaddition\-1\.5\.10\.jar)
-- [Create Deco](https://modrinth.com/mod/sMvUb4Rb) [2\.1\.2] by Kayla, Talrey, Ordana, Cassian (createdeco\-2\.1\.2\-1\.21\.1\-neo\.jar)
-- [Create: CC Total Logistics](https://modrinth.com/mod/FuyTRq2g) [0\.3\.6] by xenonli \(xeli\) (createcclogistics\-1\.21\.1\-0\.3\.6\.jar)
-- [Create: Copycats\+](https://modrinth.com/mod/UT2M39wf) [3\.0\.4\+mc\.1\.21\.1\-neoforge] by Lysine, Bennyboy1695, Redcat\_XVIII (copycats\-3\.0\.4\+mc\.1\.21\.1\-neoforge\.jar)
-- [Create: Dragons Plus](https://modrinth.com/mod/dzb1a5WV) [1\.8\.7] by DragonsPlus (create\-dragons\-plus\-1\.8\.7\.jar)
-- [Create: Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [2\.3\.0] by DragonsPlus (create\-enchantment\-industry\-2\.3\.0\.jar)
-- [Create: Escalated](https://www.curseforge.com/projects/1260145) [1\.2\.1] by rbasamoyai (escalated\-1\.2\.1\-create\.6\.0\.8\-mc\.1\.21\.1\-neoforge\.jar)
-- [Create: New Age](https://www.curseforge.com/projects/905861) [1\.1\.7c\+mc1\.21\.1] by Antarctic Gardens (create\-new\-age\-1\.1\.7c\+neoforge\-mc1\.21\.1\.jar)
-- [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.19\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel (CreateNumismatics\-1\.0\.19\+neoforge\-mc1\.21\.1\.jar)
-- [Create: Power Grid](https://www.curseforge.com/projects/1321420) [0\.5\.4] by patryk3211, Da\-Negy, rvndm, casvara (powergrid\-mc1\.21\.1\-0\.5\.4\.jar)
-- [Create: Solar Powered](https://www.curseforge.com/projects/1498600) [1\.2\.5] by HachiroUwU (createsolar\-1\.2\.5\.jar)
-- [Create: Steam 'n' Rails 1\.21\.1](https://modrinth.com/mod/L3Jv0QZI) [0\.2\.0\-beta\.2\+neoforge\-mc1\.21\.1] by PoppyBlossom, Chameleon538, gblfxt (railways\-0\.2\.0\-beta\.2\+neoforge\-mc1\.21\.1\.jar)
-- [Create: The Factory Must Grow](https://www.curseforge.com/projects/693815) [1\.2\.0] by DrMangoTea, Pepa, Luna (tfmg\-1\.2\.0\.jar)
-- [CreativeCore](https://www.curseforge.com/projects/257814) [2\.13\.20] by CreativeMD (CreativeCore\_NEOFORGE\_v2\.13\.20\_mc1\.21\.1\.jar)
-- [Crops Love Rain](https://modrinth.com/mod/cRci7UZp) [3\.2\.1] by ThePoultryMan (cropsloverain\-3\.2\.1\.jar)
-- [Cubes Without Borders](https://modrinth.com/mod/ETlrkaYF) [3\.0\.0\+mc1\.21] by Kir\_Antipov (cwb\-neoforge\-3\.0\.0\+mc1\.21\.jar)
-- [Curios API](https://www.curseforge.com/projects/309927) [9\.5\.1\+1\.21\.1] by C4 (curios\-neoforge\-9\.5\.1\+1\.21\.1\.jar)
-- [DarkUtilities](https://modrinth.com/mod/CkqTAIaP) [21\.1\.1] by Darkhax (darkutils\-neoforge\-1\.21\.1\-21\.1\.1\.jar)
-- [Default Options](https://modrinth.com/mod/WEg59z5b) [21\.1\.5] by BlayTheNinth (defaultoptions\-neoforge\-1\.21\.1\-21\.1\.5\.jar)
-- [Default Server Properties](https://modrinth.com/mod/Fnrzx9Jl) [21\.0\.0] by ErrorMikey (default\-server\-properties\-neoforge\-21\.0\.0\.jar\.disabled)
-- [Delete Worlds To Trash](https://modrinth.com/mod/7diJQfvM) [21\.1\.0] by Fuzs (DeleteWorldsToTrash\-v21\.1\.0\-1\.21\.1\-NeoForge\.jar)
-- [Ding](https://modrinth.com/mod/UEtTD3gP) [1\.5\.0] by iChun (Ding\-1\.21\-NeoForge\-1\.5\.0\.jar)
-- [Distant Horizons](https://www.curseforge.com/projects/508933) [2\.3\.6\-b] (DistantHorizons\-2\.3\.6\-b\-1\.21\.1\-fabric\-neoforge\.jar\.disabled)
-- [Diversity Delight](https://www.curseforge.com/projects/1381979) [1\.0\.0] by shakkashakkas (diversitydelight\-1\.1\.1\.jar\.disabled)
-- [Domum Ornamentum](https://www.curseforge.com/projects/527361) [1\.0\.233\-snapshot] by LDTTeam, OrionDevelopment (domum\-ornamentum\-1\.0\.233\-snapshot\-main\.jar)
-- [Double Doors](https://modrinth.com/mod/JrvR9OHr) [7\.2] by Rick South (doubledoors\-1\.21\.1\-7\.2\.jar)
-- [Drip Sounds](https://modrinth.com/mod/T8MMXTpr) [0\.5\.2] by PieKing1215 (Drip Sounds\-0\.5\.2\+1\.21\.8\-NeoForge\.jar)
-- [Dynamic Electricity](https://modrinth.com/mod/gYqTAyBw) [1\.2\.1\-0] by skip999 (dynamicelectricity\-1\.21\.1\-1\.2\.1\-0\.jar)
-- [Dynamic FPS](https://www.curseforge.com/projects/335493) [3\.9\.5] by juliand665 & LostLuma (dynamic\-fps\-3\.9\.5\+minecraft\-1\.21\.0\-neoforge\.jar)
-- [Dynamic Trees](https://www.curseforge.com/projects/252818) [1\.5\.1] by Ferreusveritas (dynamictrees\-neoforge\-1\.21\.1\-1\.5\.1\.jar)
-- [Dynamic Trees Plus](https://www.curseforge.com/projects/478155) [1\.3\.0\-BETA04] by Ferreusveritas, Max Hyper, Harley O'Connor (dynamictreesplus\-1\.3\.0\-BETA04\.jar)
-- [Dynamic Trees for Regions Unexplored](https://www.curseforge.com/projects/1157051) [1\.1\.0] by DviousDingle, Vimhax (dtru\-1\.1\.0\.jar)
-- [Easy Villagers](https://modrinth.com/mod/Kaov2qgi) [1\.21\.1\-1\.1\.41] by Max Henkel (easy\-villagers\-neoforge\-1\.21\.1\-1\.1\.41\.jar)
-- [Eccentric Tome](https://www.curseforge.com/projects/597522) [1\.21\.1\-1\.2\.0] by EccentricVamp, Thepigcat76 (eccentrictome\-1\.21\.1\-1\.2\.0\.jar)
-- [Ecliptic Seasons](https://www.curseforge.com/projects/1118306) [0\.12\.5\.4] by joe\_vettek\(jianzoushihu\), Sam\_Chai, RoitoLeonine (EclipticSeasons\-1\.21\.1\-neoforge\-0\.12\.5\.4\.jar)
-- [Ecliptic Seasons \- Regions Unexplored](https://www.curseforge.com/projects/1353228) [1\.0] by joe\_vettek\(jianzoushihu\) (EclipticSeasonsRU\-1\.0\.jar)
-- [Ecliptic Seasons: MultiMod Patch](https://www.curseforge.com/projects/1316748) [0\.21\.0\.1] by joe\_vettek\(jianzoushihu\) (Ecliptic\-Seasons\-MultiMod\-Patch\-1\.21\.1\-neoforge\-0\.21\.0\.1\.jar)
-- [Electrodynamics](https://www.curseforge.com/projects/316867) [1\.0\.0\-1] by aurilisdev, skip999 (electrodynamics\-1\.21\.1\-1\.0\.0\-1\.jar)
-- [Ender IO](https://modrinth.com/mod/49ZofO4f) [8\.2\.6\-beta] by CrazyPants, tterrag, HenryLoenwind, MatthiasM, CyanideX, EpicSquid, Rover656, HypherionSA, liliandev, Ferri\_Arnus, dphaldes (enderio\-8\.2\.6\-beta\.jar)
-- [Energy Meter](https://modrinth.com/mod/MbejSZ2E) [1\.21\.1\-0\.4\.0] by Almost Reliable (energymeter\-neoforge\-1\.21\.1\-0\.4\.0\.jar)
-- [EntityCulling](https://www.curseforge.com/projects/448233) [1\.9\.4] by tr7zw (entityculling\-neoforge\-1\.9\.4\-mc1\.21\.1\.jar)
-- [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude (ExplorersCompass\-1\.21\.1\-3\.4\.0\-neoforge\.jar)
-- [Extended Tools](https://www.curseforge.com/projects/451412) [0\.7\.0\-1] by aurilisdev, pyro206 (extendedtools\-1\.21\.1\-0\.7\.0\-1\.jar)
-- [Extra Disks](https://modrinth.com/mod/Tlo2tahX) [1\.21\.1\-4\.0\.14] by MelanX (ExtraDisks\-1\.21\.1\-4\.0\.14\.jar)
-- [Extreme Reactors](https://modrinth.com/mod/idkvShUy) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki (ExtremeReactors2\-1\.21\.1\-2\.4\.9\.jar)
-- [Extreme Sound Muffler](https://modrinth.com/mod/5IIKsxiL) [3\.56] by LeoBeliik (ExtremeSoundMuffler\-3\.56\_NeoForge\-1\.21\.jar)
-- [FTB Chunks](https://www.curseforge.com/projects/314906) [2101\.1\.14] by FTB Team (ftb\-chunks\-neoforge\-2101\.1\.14\.jar)
-- [FTB Essentials](https://www.curseforge.com/projects/410811) [2101\.1\.9] by FTB Team (ftb\-essentials\-neoforge\-2101\.1\.9\.jar)
-- [FTB Library](https://www.curseforge.com/projects/404465) [2101\.1\.31] by FTB Team (ftb\-library\-neoforge\-2101\.1\.31\.jar)
-- [FTB Quests](https://www.curseforge.com/projects/289412) [2101\.1\.24] by FTB Team (ftb\-quests\-neoforge\-2101\.1\.24\.jar)
-- [FTB Ranks](https://www.curseforge.com/projects/314905) [2101\.1\.3] by FTB Team (ftb\-ranks\-neoforge\-2101\.1\.3\.jar)
-- [FTB Teams](https://www.curseforge.com/projects/404468) [2101\.1\.10] by FTB Team (ftb\-teams\-neoforge\-2101\.1\.10\.jar)
-- [FTB Ultimine](https://www.curseforge.com/projects/386134) [2101\.1\.13] by FTB Team (ftb\-ultimine\-neoforge\-2101\.1\.13\.jar)
-- [Fallingleaves](https://www.curseforge.com/projects/463155) [2\.5\.1] by Cheaterpaul, Fourmisain, BrekiTomasson and RandomMcSomethin (fallingleaves\-1\.21\.1\-2\.5\.1\.jar)
-- [Farmer's Cutting: Regions Unexplored](https://www.curseforge.com/projects/1133629) [1\.21\-1\.1a\-neoforge] by Joshcraft2002 (farmers\-cutting\-regions\-unexplored\-1\.21\-1\.1a\-neoforge\.jar\.disabled)
-- [Farmer's Delight](https://www.curseforge.com/projects/398521) [1\.2\.9] by vectorwing (FarmersDelight\-1\.21\.1\-1\.2\.9\.jar)
-- [Farming for Blockheads](https://www.curseforge.com/projects/261924) [21\.1\.12] by BlayTheNinth (farmingforblockheads\-neoforge\-1\.21\.1\-21\.1\.12\.jar)
-- [Fast Workbench](https://www.curseforge.com/projects/288885) [9\.1\.3] by Shadows\_of\_Fire (FastWorkbench\-1\.21\.1\-9\.1\.3\.jar)
-- [FastFurnace](https://www.curseforge.com/projects/299540) [9\.0\.1] by Shadows\_of\_Fire (FastFurnace\-1\.21\.1\-9\.0\.1\.jar)
-- [Faster Ladder Climbing](https://modrinth.com/mod/ylYAPOKe) [0\.2\.14] by JaSpr, forkbomb (fasterladderclimbing\-0\.2\.14\.jar)
-- [Ferrite Core](https://www.curseforge.com/projects/429235) [7\.0\.2] by malte0811 (ferritecore\-7\.0\.2\-neoforge\.jar)
-- [Followers Teleport Too](https://modrinth.com/mod/E5YVNsbH) [2\.7] by Rick South (followersteleporttoo\-1\.21\.1\-2\.7\.jar)
-- [Forge Config API Port](https://modrinth.com/mod/ohNO6lps) [21\.1\.6] by Fuzs (ForgeConfigAPIPort\-v21\.1\.6\-1\.21\.1\-NeoForge\.jar)
-- [Framework](https://www.curseforge.com/projects/549225) [0\.13\.11] by MrCrayfish (framework\-neoforge\-1\.21\.1\-0\.13\.11\.jar)
-- [Functional Storage](https://www.curseforge.com/projects/556861) [1\.21\.1\-1\.5\.5] by Buuz135, Rid (functionalstorage\-1\.21\.1\-1\.5\.5\.jar)
-- [Fusion](https://modrinth.com/mod/p19vrgc2) [1\.2\.12] by SuperMartijn642 (fusion\-1\.2\.12\-neoforge\-mc1\.21\.1\.jar)
-- [Fzzy Config](https://www.curseforge.com/projects/1005914) [0\.7\.3\+1\.21\+neoforge] by fzzyhmstrs (fzzy\_config\-0\.7\.3\+1\.21\+neoforge\.jar)
-- [GeckoLib 4](https://www.curseforge.com/projects/388172) [4\.8\.2] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin (geckolib\-neoforge\-1\.21\.1\-4\.8\.2\.jar)
-- [GlitchCore](https://www.curseforge.com/projects/955399) [2\.1\.0\.0] by Adubbz (GlitchCore\-neoforge\-1\.21\.1\-2\.1\.0\.0\.jar)
-- [GuideME](https://modrinth.com/mod/Ck4E7v7R) [21\.1\.15] by shartte (guideme\-21\.1\.15\.jar)
-- [HammerLib](https://modrinth.com/mod/PlkSuVtM) [21\.0\.14] by Zeitheron (HammerLib\-1\.21\-21\.0\.14\.jar)
-- [Handcrafted](https://www.curseforge.com/projects/538214) [4\.0\.3] by Alex Nijjar, Kekie6 (handcrafted\-neoforge\-1\.21\.1\-4\.0\.3\.jar)
-- [Hide Experimental Warning](https://modrinth.com/mod/Rm4OOdHd) [1\.2] by Rick South (hideexperimentalwarning\-1\.21\.1\-1\.2\.jar)
-- [ImmediatelyFast](https://www.curseforge.com/projects/686911) [1\.6\.8\+1\.21\.1] by RK\_01 (ImmediatelyFast\-NeoForge\-1\.6\.8\+1\.21\.1\.jar)
-- [Improved Mobs Mod](https://www.curseforge.com/projects/282639) [1\.21\.1\-1\.15\.2\-neoforge] by Flemmli97 (improvedmobs\-1\.21\.1\-1\.15\.2\-neoforge\.jar)
-- [Improved Sign Editing](https://modrinth.com/mod/EWQifKYI) [1\.5] by Rick South (improvedsignediting\-1\.21\.1\-1\.5\.jar\.disabled)
-- [Infinite Trading](https://modrinth.com/mod/U3eoZT3o) [4\.6] by Rick South (infinitetrading\-1\.21\.1\-4\.6\.jar)
-- [Insanetnt](https://modrinth.com/mod/H0UVFkpe) [1\.0\.1] by Dreamcritting (Insane tnt 1\.21\.1 v1\.4\.1 \(Forge\)\.jar)
+- [3d\-Skin\-Layers](https://www.curseforge.com/projects/521480) [1\.9\.2] by tr7zw
+- [AE Omni Cells](https://modrinth.com/mod/RYE1pYyr) [1\.1\.2] by Frostbite\(Code\), MHanHanBing\(Art\)
+- [AE2WTLib](https://modrinth.com/mod/pNabrMMw) [19\.4\.1] by mari\_023, Ridanisaurus
+- [Additional Lights](https://www.curseforge.com/projects/384991) [2\.1\.10] by mgen256
+- [Advanced Backups](https://modrinth.com/mod/Jrmoreqs) [3\.7\.1] by Heather White
+- [Advanced Peripherals](https://modrinth.com/mod/SOw6jD6x) [0\.7\.61b] by Srendi
+- [Alarms](https://www.curseforge.com/projects/419734) [4\.1] by Orvan
+- [All The Leaks](https://www.curseforge.com/projects/1091339) [1\.1\.4\+1\.21\.1\-neoforge] by Uncandango
+- [AllTheCompressed](https://www.curseforge.com/projects/514045) [4\.4\.0] by Pdiddy973
+- [AmbientEnvironment](https://www.curseforge.com/projects/320163) [18\.0\.0\.2] by Jaredlll08
+- [AmbientSounds](https://www.curseforge.com/projects/254284) [6\.3\.1] by CreativeMD, AriaFreeze
+- [Angry Mobs](https://www.curseforge.com/projects/430225) [7\.0\.0] by Mrbysco, ShyNieke
+- [AppleSkin](https://www.curseforge.com/projects/248787) [3\.0\.7\+mc1\.21] by squeek
+- [Applied Energistics 2](https://modrinth.com/mod/XxWD5pD3) [19\.2\.17] by Team AppliedEnergistics
+- [Aquaculture 2](https://www.curseforge.com/projects/60028) [2\.7\.16] by Shadowclaimer, Girafi
+- [Aquaculture Delight](https://www.curseforge.com/projects/961988) [1\.1\.0] by NoCube
+- [Architectury](https://www.curseforge.com/projects/419699) [13\.0\.8] by shedaniel
+- [Assembly Line](https://www.curseforge.com/projects/404360) [0\.8\.0\-1] by aurilisdev, skip999
+- [Athena](https://www.curseforge.com/projects/841890) [4\.0\.2] by ThatGravyBoat
+- [Bad Packets](https://www.curseforge.com/projects/615134) [0\.8\.2] by deirn
+- [BadOptimizations](https://www.curseforge.com/projects/949555) [2\.4\.0] by Thosea
+- [Ballistix](https://www.curseforge.com/projects/443915) [1\.0\.0\-2] by aurilisdev, skip999
+- [Balm](https://www.curseforge.com/projects/531761) [21\.0\.56] by BlayTheNinth
+- [Better Advancements](https://www.curseforge.com/projects/272515) [0\.4\.3\.21] by way2muchnoise
+- [Better Animations Collection](https://www.curseforge.com/projects/323976) [21\.1\.1] by KodaichiZero, Fuzs
+- [Better Compatibility Checker](https://www.curseforge.com/projects/551894) [21\.1\.7] by Gaz\(Gaz492\)
+- [Better Ping Display](https://modrinth.com/mod/ZvaHbwoZ) [1\.1] by Quintinity
+- [Better lib](https://modrinth.com/mod/2x0ULgTj) [1\.0\.109] by Reggarf
+- [BetterF3](https://modrinth.com/mod/8shC1gFX) [11\.0\.3] by TreyRuffy and cominixo
+- [BetterThanMending](https://modrinth.com/mod/Lvv4SHrK) [2\.2\.0] by Legobmw99
+- [Bigger AE2](https://modrinth.com/mod/tHmKhHkk) [1\.4\.8] by DancingSnow
+- [Blastcraft](https://www.curseforge.com/projects/405322) [0\.6\.0\-1] by aurilisdev
+- [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) [21\.1\.81] by Darkhax
+- [BotanyPots](https://modrinth.com/mod/U6BUTZ7K) [21\.1\.41] by Darkhax
+- [BotanyTrees](https://modrinth.com/mod/mvs7RoIW) [21\.1\.3] by Darkhax
+- [CC: BallistiX](https://modrinth.com/mod/ArDio8kc) [1\.21\.1\-1\.6\.1] by Thorium, Presti
+- [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) [1\.117\.1] by Daniel Ratcliffe, Aaron Mills, SquidDev
+- [CC:C Bridge](https://www.curseforge.com/projects/656214) [1\.7\.2] by Sammy L\. Koch
+- [CCSecureBoot](https://modrinth.com/mod/8S3qbPSr) [1\.0\.2] by JackMacWindows
+- [Cable Tiers](https://modrinth.com/mod/UsLNxQgK) [1\.21\.1\-0\.6\.11] by Ultramega
+- [Chat Heads](https://modrinth.com/mod/Wb5oqrBJ) [0\.15\.1] by dzwdz, Fourmisain
+- [ChatNotify](https://modrinth.com/mod/Iudurxl8) [2\.6\.6\+1\.21\.1] by NotRyken
+- [Chemical Science](https://www.curseforge.com/projects/1062574) [1\.21\.1\-3\.0\.5] by Roi Pasteque
+- [Chipped](https://www.curseforge.com/projects/456956) [4\.0\.2] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat
+- [ChoiceTheorem's Overhauled Village](https://www.curseforge.com/projects/623908) [3\.6\.0] by ChoiceTheorem
+- [Chunky](https://www.curseforge.com/projects/485681) [1\.4\.23] by pop4959
+- [Classic Peripherals](https://modrinth.com/mod/F0AMrDjl) [0\.3\.1] by AlexDevs
+- [Cloth Config v15 API](https://www.curseforge.com/projects/348521) [15\.0\.140] by shedaniel
+- [Clumps](https://www.curseforge.com/projects/256717) [19\.0\.0\.1] by Jared
+- [Collective](https://modrinth.com/mod/e0M1UDsY) [8\.17] by Rick South
+- [Configured](https://www.curseforge.com/projects/457570) [2\.6\.3] by MrCrayfish
+- [Controllable](https://www.curseforge.com/projects/317269) [0\.25\.4] by MrCrayfish
+- [Controlling](https://modrinth.com/mod/xv94TkTM) [19\.0\.5] by Jaredlll08
+- [Cooking for Blockheads](https://modrinth.com/mod/vJnhuDde) [21\.1\.20] by BlayTheNinth
+- [Corn Delight](https://www.curseforge.com/projects/577805) [1\.1\.8\-1\.21\.1] by MCMOD Modding Group
+- [CoroUtil](https://www.curseforge.com/projects/237749) [1\.21\.0\-1\.3\.8] by Corosus
+- [CraftTweaker](https://modrinth.com/mod/Xg35A4rS) [21\.0\.38] by Jaredlll08, Kindlich, StanHebben and TheSilkMiner
+- [Crash Assistant](https://modrinth.com/mod/ix1qq8Ux) [1\.11\.8] by KostromDan
+- [Crash Utilities](https://www.curseforge.com/projects/371813) [9\.0\.4] by Darkere
+- [Create](https://modrinth.com/mod/LNytGWDc) [6\.0\.10] by simibubi
+- [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) [1\.1\.3] by Simulated Team
+- [Create Crafts & Additions](https://modrinth.com/mod/kU1G12Nn) [1\.5\.10] by MRH0
+- [Create Deco](https://modrinth.com/mod/sMvUb4Rb) [2\.1\.2] by Kayla, Talrey, Ordana, Cassian
+- [Create Hypertube](https://modrinth.com/mod/ATDdrG1y) [0\.4\.0\-COMPAT] by Rok
+- [Create Simple Generator](https://www.curseforge.com/projects/1236032) [1\.0\.8\-1\.21\.1] by LD\_Anvil
+- [Create cobblestone](https://modrinth.com/mod/ihpnEd80) [1\.4\.9\+neoforge\-1\.21\.1\-130] by MrStickyPiston
+- [Create: Additional Logistics](https://modrinth.com/mod/CZaz7aje) [1\.4\.5] by Khloe Leclair
+- [Create: CC Total Logistics](https://modrinth.com/mod/FuyTRq2g) [0\.3\.6] by xenonli \(xeli\)
+- [Create: Copycats\+](https://modrinth.com/mod/UT2M39wf) [3\.0\.4\+mc\.1\.21\.1\-neoforge] by Lysine, Bennyboy1695, Redcat\_XVIII
+- [Create: Dragons Plus](https://modrinth.com/mod/dzb1a5WV) [1\.8\.7] by DragonsPlus
+- [Create: Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [2\.3\.0] by DragonsPlus
+- [Create: Escalated](https://www.curseforge.com/projects/1260145) [1\.2\.1] by rbasamoyai
+- [Create: New Age](https://www.curseforge.com/projects/905861) [1\.1\.7c\+mc1\.21\.1] by Antarctic Gardens
+- [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.19\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
+- [Create: Power Grid](https://www.curseforge.com/projects/1321420) [0\.5\.4] by patryk3211, Da\-Negy, rvndm, casvara
+- [Create: Solar Powered](https://www.curseforge.com/projects/1498600) [1\.2\.5] by HachiroUwU
+- [Create: Steam 'n' Rails 1\.21\.1](https://modrinth.com/mod/L3Jv0QZI) [0\.2\.0\-beta\.2\+neoforge\-mc1\.21\.1] by PoppyBlossom, Chameleon538, gblfxt
+- [Create: The Factory Must Grow](https://www.curseforge.com/projects/693815) [1\.2\.0] by DrMangoTea, Pepa, Luna
+- [Create: Trading Floor](https://modrinth.com/mod/WROfLLvn) [3\.0\.16] by Cake, Tazer
+- [Create: Ultimate Factory](https://modrinth.com/mod/N9QToVpw) [1\.9\.0] by robinfrt
+- [Create: more features](https://modrinth.com/mod/bx3EyygU) [0\.8\.0] by Daniil\_White, Tamlighter
+- [Create\_Better\_Villagers](https://modrinth.com/mod/kS90mr4y) [1\.3\.0] by Reggarf aka Anoop Singh
+- [CreativeCore](https://www.curseforge.com/projects/257814) [2\.13\.20] by CreativeMD
+- [Crops Love Rain](https://modrinth.com/mod/cRci7UZp) [3\.2\.1] by ThePoultryMan
+- [Cubes Without Borders](https://modrinth.com/mod/ETlrkaYF) [3\.0\.0\+mc1\.21] by Kir\_Antipov
+- [Curios API](https://www.curseforge.com/projects/309927) [9\.5\.1\+1\.21\.1] by C4
+- [DarkUtilities](https://modrinth.com/mod/CkqTAIaP) [21\.1\.1] by Darkhax
+- [Default Options](https://modrinth.com/mod/WEg59z5b) [21\.1\.5] by BlayTheNinth
+- [Default Server Properties](https://modrinth.com/mod/Fnrzx9Jl) [21\.0\.0] by ErrorMikey
+- [Delete Worlds To Trash](https://modrinth.com/mod/7diJQfvM) [21\.1\.0] by Fuzs
+- [Ding](https://modrinth.com/mod/UEtTD3gP) [1\.5\.0] by iChun
+- [Distant Horizons](https://www.curseforge.com/projects/508933) [2\.3\.6\-b]
+- [Diversity Delight](https://www.curseforge.com/projects/1381979) [1\.0\.0] by shakkashakkas
+- [Domum Ornamentum](https://www.curseforge.com/projects/527361) [1\.0\.233\-snapshot] by LDTTeam, OrionDevelopment
+- [Double Doors](https://modrinth.com/mod/JrvR9OHr) [7\.2] by Rick South
+- [Drip Sounds](https://modrinth.com/mod/T8MMXTpr) [0\.5\.2] by PieKing1215
+- [Dynamic Electricity](https://modrinth.com/mod/gYqTAyBw) [1\.2\.1\-0] by skip999
+- [Dynamic FPS](https://www.curseforge.com/projects/335493) [3\.9\.5] by juliand665 & LostLuma
+- [Dynamic Trees](https://www.curseforge.com/projects/252818) [1\.5\.1] by Ferreusveritas
+- [Dynamic Trees Plus](https://www.curseforge.com/projects/478155) [1\.3\.0\-BETA04] by Ferreusveritas, Max Hyper, Harley O'Connor
+- [Dynamic Trees for Regions Unexplored](https://www.curseforge.com/projects/1157051) [1\.1\.0] by DviousDingle, Vimhax
+- [Easy Anvils](https://modrinth.com/mod/OZBR5JT5) [21\.1\.0] by Fuzs
+- [Easy Villagers](https://modrinth.com/mod/Kaov2qgi) [1\.21\.1\-1\.1\.41] by Max Henkel
+- [Eccentric Tome](https://www.curseforge.com/projects/597522) [1\.21\.1\-1\.2\.0] by EccentricVamp, Thepigcat76
+- [Ecliptic Seasons](https://www.curseforge.com/projects/1118306) [0\.12\.5\.4] by joe\_vettek\(jianzoushihu\), Sam\_Chai, RoitoLeonine
+- [Ecliptic Seasons \- Regions Unexplored](https://www.curseforge.com/projects/1353228) [1\.0] by joe\_vettek\(jianzoushihu\)
+- [Ecliptic Seasons: MultiMod Patch](https://www.curseforge.com/projects/1316748) [0\.21\.0\.1] by joe\_vettek\(jianzoushihu\)
+- [Electrodynamics](https://www.curseforge.com/projects/316867) [1\.0\.0\-1] by aurilisdev, skip999
+- [Ender IO](https://modrinth.com/mod/49ZofO4f) [8\.2\.6\-beta] by CrazyPants, tterrag, HenryLoenwind, MatthiasM, CyanideX, EpicSquid, Rover656, HypherionSA, liliandev, Ferri\_Arnus, dphaldes
+- [Energy Meter](https://modrinth.com/mod/MbejSZ2E) [1\.21\.1\-0\.4\.0] by Almost Reliable
+- [EntityCulling](https://www.curseforge.com/projects/448233) [1\.9\.4] by tr7zw
+- [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude
+- [Extended Tools](https://www.curseforge.com/projects/451412) [0\.7\.0\-1] by aurilisdev, pyro206
+- [Extra Disks](https://modrinth.com/mod/Tlo2tahX) [1\.21\.1\-4\.0\.14] by MelanX
+- [Extreme Reactors](https://modrinth.com/mod/idkvShUy) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki
+- [Extreme Sound Muffler](https://modrinth.com/mod/5IIKsxiL) [3\.56] by LeoBeliik
+- [FTB Chunks](https://www.curseforge.com/projects/314906) [2101\.1\.14] by FTB Team
+- [FTB Essentials](https://www.curseforge.com/projects/410811) [2101\.1\.9] by FTB Team
+- [FTB Library](https://www.curseforge.com/projects/404465) [2101\.1\.31] by FTB Team
+- [FTB Quests](https://www.curseforge.com/projects/289412) [2101\.1\.24] by FTB Team
+- [FTB Ranks](https://www.curseforge.com/projects/314905) [2101\.1\.3] by FTB Team
+- [FTB Teams](https://www.curseforge.com/projects/404468) [2101\.1\.10] by FTB Team
+- [FTB Ultimine](https://www.curseforge.com/projects/386134) [2101\.1\.13] by FTB Team
+- [Fallingleaves](https://www.curseforge.com/projects/463155) [2\.5\.1] by Cheaterpaul, Fourmisain, BrekiTomasson and RandomMcSomethin
+- [Farmer's Cutting: Regions Unexplored](https://www.curseforge.com/projects/1133629) [1\.21\-1\.1a\-neoforge] by Joshcraft2002
+- [Farmer's Delight](https://www.curseforge.com/projects/398521) [1\.2\.9] by vectorwing
+- [Farming for Blockheads](https://www.curseforge.com/projects/261924) [21\.1\.12] by BlayTheNinth
+- [Fast Workbench](https://www.curseforge.com/projects/288885) [9\.1\.3] by Shadows\_of\_Fire
+- FastBoot [1\.3\.0] by dnlayu
+- [FastFurnace](https://www.curseforge.com/projects/299540) [9\.0\.1] by Shadows\_of\_Fire
+- [Faster Ladder Climbing](https://modrinth.com/mod/ylYAPOKe) [0\.2\.14] by JaSpr, forkbomb
+- [Ferrite Core](https://www.curseforge.com/projects/429235) [7\.0\.2] by malte0811
+- [Followers Teleport Too](https://modrinth.com/mod/E5YVNsbH) [2\.7] by Rick South
+- [Forge Config API Port](https://modrinth.com/mod/ohNO6lps) [21\.1\.6] by Fuzs
+- [Framework](https://www.curseforge.com/projects/549225) [0\.13\.11] by MrCrayfish
+- [Functional Storage](https://www.curseforge.com/projects/556861) [1\.21\.1\-1\.5\.5] by Buuz135, Rid
+- [Fusion](https://modrinth.com/mod/p19vrgc2) [1\.2\.12] by SuperMartijn642
+- [Fzzy Config](https://www.curseforge.com/projects/1005914) [0\.7\.3\+1\.21\+neoforge] by fzzyhmstrs
+- [GeckoLib 4](https://www.curseforge.com/projects/388172) [4\.8\.2] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
+- [Generator Galore](https://modrinth.com/mod/blEO0qto) [1\.21\.1\-1\.3\.4] by LobsterJonn
+- [GlitchCore](https://www.curseforge.com/projects/955399) [2\.1\.0\.0] by Adubbz
+- [GuideME](https://modrinth.com/mod/Ck4E7v7R) [21\.1\.15] by shartte
+- [HammerLib](https://modrinth.com/mod/PlkSuVtM) [21\.0\.14] by Zeitheron
+- [Hide Experimental Warning](https://modrinth.com/mod/Rm4OOdHd) [1\.2] by Rick South
+- [ImmediatelyFast](https://www.curseforge.com/projects/686911) [1\.6\.8\+1\.21\.1] by RK\_01
+- [Improved Sign Editing](https://modrinth.com/mod/EWQifKYI) [1\.5] by Rick South
+- [Infinite Trading](https://modrinth.com/mod/U3eoZT3o) [4\.6] by Rick South
+- [Insanetnt](https://modrinth.com/mod/H0UVFkpe) [1\.0\.1] by Dreamcritting
 - [Inventory Profiles Next](https://www.curseforge.com/projects/495267) [2\.2\.1] by Mirinimi
- (InventoryProfilesNext\-neoforge\-1\.21\.1\-2\.2\.1\.jar)
-- [Iris](https://www.curseforge.com/projects/455508) [1\.8\.12\-snapshot\+mc1\.21\.1\-local] by coderbot, IMS212 (iris\-neoforge\-1\.8\.12\+mc1\.21\.1\.jar)
-- [Iron Chests](https://www.curseforge.com/projects/228756) [1\.21\-neoforge\-16\.0\.7] by cpw, alexbegt, progwml6 (ironchest\-1\.21\-neoforge\-16\.0\.7\.jar)
-- [Iron Furnaces](https://modrinth.com/mod/yPlaLxD1) [4\.3\.2] by Qelifern \(pizzaatime\), XenoMustache (ironfurnaces\-neoforge\-1\.21\.1\-4\.3\.2\.jar)
-- [JEI Integration Reborn](https://modrinth.com/mod/hh0hqGM2) [1\.0\.2] by Error1015 (jei\_integration\_reborn\-1\.0\.2\.jar)
-- [Jade](https://modrinth.com/mod/nvQzSEkH) [15\.10\.5\+neoforge] by Snownee (Jade\-1\.21\.1\-NeoForge\-15\.10\.5\.jar)
-- [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [19\.27\.0\.340] by mezz (jei\-1\.21\.1\-neoforge\-19\.27\.0\.340\.jar)
-- [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [NrSebcsG] (kotlinforforge\-5\.11\.0\-all\.jar)
-- [KubeJS](https://modrinth.com/mod/umyGl7zF) [2101\.7\.2\-build\.348] by latvian\.dev (kubejs\-neoforge\-2101\.7\.2\-build\.348\.jar)
-- [Legendary Survival Overhaul](https://www.curseforge.com/projects/840254) [2\.3\.24\.6] by Sfiomn (legendarysurvivaloverhaul\-1\.21\.1\-2\.3\.24\.6\.jar\.disabled)
-- [Lithium](https://modrinth.com/mod/gvQqBUqZ) [0\.15\.3\+mc1\.21\.1] by 2No2Name, JellySquid (lithium\-neoforge\-0\.15\.3\+mc1\.21\.1\.jar)
-- [Lithostitched](https://www.curseforge.com/projects/936015) [1\.5\.2] by Apollo (lithostitched\-1\.5\.2\-neoforge\-1\.21\.1\.jar)
-- [Lootr](https://modrinth.com/mod/EltpO5cN) [1\.21\.1\-1\.11\.37\.118] by Noobanidus (lootr\-neoforge\-1\.21\.1\-1\.11\.37\.118\.jar)
-- [Macaw's Bridges](https://modrinth.com/mod/GURcjz8O) [3\.1\.2] by Sketch Macaw & Peachy Macaw (mcw\-bridges\-3\.1\.2\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Doors](https://modrinth.com/mod/kNxa8z3e) [1\.1\.5] by Sketch Macaw & Sketch Peachy (mcw\-doors\-1\.1\.5\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Fences and Walls](https://modrinth.com/mod/GmwLse2I) [1\.2\.1] by Sketch Macaw & Peachy Macaw (mcw\-mcwfences\-1\.2\.1\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Furniture](https://modrinth.com/mod/dtWC90iB) [3\.4\.1] by Sketch Macaw (mcw\-furniture\-3\.4\.1\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Lights and Lamps](https://modrinth.com/mod/w4an97C2) [1\.1\.5] by Sketch Macaw & Peachy Macaw (mcw\-lights\-1\.1\.5\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Paintings](https://modrinth.com/mod/okE6QVAY) [1\.1\.0] by Art made by Peachy, coded by Sketch Macaw (mcw\-paintings\-1\.1\.0\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Paths and Pavings](https://modrinth.com/mod/VRLhWB91) [1\.1\.1] by Sketch Macaw & Peachy Macaw (mcw\-mcwpaths\-1\.1\.1\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Roofs](https://modrinth.com/mod/B8jaH3P1) [2\.3\.2] by Sketch Macaw & Sketch Peachy (mcw\-roofs\-2\.3\.2\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Stairs and Balconies](https://modrinth.com/mod/iP3wH1ha) [1\.0\.2] by Sketch Macaw & Sketch Peachy (mcw\-mcwstairs\-1\.0\.2\-mc1\.21\.1neoforge\.jar)
-- [Macaw's Trapdoors](https://modrinth.com/mod/n2fvCDlM) [1\.1\.5] by Sketch Macaw & Peachy Macaw (mcw\-trapdoors\-1\.1\.5\-mc1\.21\.1neoforge\.jar)
-- [Mekanism](https://modrinth.com/mod/Ce6I4WUE) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd (Mekanism\-1\.21\.1\-10\.7\.19\.85\.jar)
-- [Mekanism: Generators](https://modrinth.com/mod/OFVYKsAk) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd (MekanismGenerators\-1\.21\.1\-10\.7\.19\.85\.jar)
-- [MetalBarrels](https://modrinth.com/mod/Zdp9LMYf) [7] by Tfarcenim (metalbarrels\-neoforge\-1\.21\.1\-7\.jar)
-- [MidnightLib](https://www.curseforge.com/projects/488090) [1\.9\.2] by TeamMidnightDust, Motschen (midnightlib\-neoforge\-1\.9\.2\+1\.21\.1\.jar)
-- [MineColonies](https://www.curseforge.com/projects/245506) [1\.1\.1300\-1\.21\.1\-snapshot] by LDT Team (minecolonies\-1\.1\.1300\-1\.21\.1\-snapshot\.jar\.disabled)
-- [Mob Catcher](https://www.curseforge.com/projects/498389) [1\.5\.4] by Kevin Pugh (MobCatcher\-NeoForge\-1\.21\.1\-1\.5\.4\.jar)
-- [Mob Grinding Utils](https://www.curseforge.com/projects/254241) [1\.1\.10\+mc1\.21\.1] by vadis365, flanks255 (mob\_grinding\_utils\-1\.1\.10\+mc1\.21\.1\.jar)
-- [ModernFix](https://www.curseforge.com/projects/790626) [5\.25\.1\+mc1\.21\.1] by embeddedt (modernfix\-neoforge\-5\.25\.1\+mc1\.21\.1\.jar)
-- [Modular Force Fields](https://www.curseforge.com/projects/322896) [0\.4\.0\-1] by aurilisdev (modularforcefields\-1\.21\.1\-0\.4\.0\-1\.jar)
-- [Moog's Structure Lib](https://www.curseforge.com/projects/1337167) [1\.1\.0\-1\.21\-1\.21\.1] by FinnDog (moogs\_structures\-1\.1\.0\-1\.21\-1\.21\.1\-neoforge\.jar)
-- [MoogsEndStructures](https://www.curseforge.com/projects/892382) [2\.0\.0] by FinnDog (MoogsEndStructures\-1\.21\-2\.0\.0\.jar)
-- [Moonlight Lib](https://www.curseforge.com/projects/499980) [1\.21\-2\.29\.32] by MehVahdJukaar (moonlight\-1\.21\-2\.29\.32\-neoforge\.jar)
-- [More Culling](https://www.curseforge.com/projects/630104) [1\.0\.6] by FX \- PR0CESS, 1Foxy2 (moreculling\-neoforge\-1\.21\.1\-1\.0\.6\.jar)
-- [More Delight](https://www.curseforge.com/projects/977515) [25\.07\.28a\-1\.21\-neoforge] by Axperty (moredelight\-25\.07\.28a\-1\.21\-neoforge\.jar)
-- [More Functional Storage](https://www.curseforge.com/projects/1166695) [1\.2\.3] by Matyrobbrt (morefunctionalstorage\-1\.2\.3\.jar)
-- [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) [2\.26\.1] by Ivan Molodetskikh \(YaLTeR\) (MouseTweaks\-neoforge\-mc1\.21\-2\.26\.1\.jar)
-- [Moving Elevators](https://modrinth.com/mod/9KZOe6HD) [1\.4\.12] by SuperMartijn642 (movingelevators\-1\.4\.12\-neoforge\-mc1\.21\.jar)
-- [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/projects/897116) [1\.0\.22] by MrCrayfish (refurbished\_furniture\-neoforge\-1\.21\.1\-1\.0\.22\.jar)
-- [Multi\-Piston](https://www.curseforge.com/projects/303278) [1\.2\.58\-1\.21\.1] by Let's Dev Together Team (multipiston\-1\.2\.58\-1\.21\.1\.jar)
-- [Mutant Monsters](https://www.curseforge.com/projects/852665) [21\.1\.1] by shcott21, Chumbanotz, Fuzs, tdstress (MutantMonsters\-v21\.1\.1\-1\.21\.1\-NeoForge\.jar)
-- [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude (NaturesCompass\-1\.21\.1\-3\.4\.0\-neoforge\.jar)
-- [NetherPortalFix](https://modrinth.com/mod/nPZr02ET) [21\.1\.1] by BlayTheNinth (netherportalfix\-neoforge\-1\.21\.1\-21\.1\.1\.jar)
-- [No Chat Reports](https://www.curseforge.com/projects/634062) [1\.21\.1\-v2\.9\.1] by Aizistral (NoChatReports\-NEOFORGE\-1\.21\.1\-v2\.9\.1\.jar)
-- [No Chat Restrictions](https://www.curseforge.com/projects/1442925) [1\.21\.11\-v1\.0\.0] by Aizistral (NoChatRestrictions\-NeoForge\-MC1\.21\.11\-v1\.0\.0\.jar)
-- [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+1\.21\.1] by Fudge (notenoughcrashes\-neoforge\-4\.4\.9\+1\.21\.1\.jar)
-- [Nuclear Science](https://www.curseforge.com/projects/318646) [0\.8\.0\-1] by aurilisdev, skip999 (nuclearscience\-1\.21\.1\-0\.8\.0\-1\.jar)
-- [Nyf's Spiders](https://www.curseforge.com/projects/686058) [2\.3\.2] by Nyfaria (nyfsspiders\-neoforge\-1\.21\.1\-2\.3\.2\.jar)
-- [Ok Zoomer](https://www.curseforge.com/projects/354047) [10\.0\.0\-beta\.13] by Ennui Langeweile and Up (ok\_zoomer\-neo\-10\.0\.0\-beta\.13\.jar)
-- [Ore Harvester](https://modrinth.com/mod/Xiv4r347) [1\.5] by Rick South (oreharvester\-1\.21\.1\-1\.5\.jar\.disabled)
-- [Ore Vein Miner](https://www.curseforge.com/projects/1357245) [1\.2] by quillphen (ore\-vein\-miner\-1\.2\.jar\.disabled)
-- [Overflowing Bars](https://modrinth.com/mod/XD7XOrAF) [21\.1\.1] by Fuzs (OverflowingBars\-v21\.1\.1\-1\.21\.1\-NeoForge\.jar)
-- [Panda's Falling Trees](https://modrinth.com/mod/i2kUe4lq) [0\.14\.0] by The Panda Oliver (fallingtrees\-neoforge\-1\.21\.1\-0\.14\.0\.jar)
-- [PandaLib](https://modrinth.com/mod/mEEGbEIu) [0\.6\.0] by The Panda Oliver (pandalib\-neoforge\-1\.21\.1\-0\.6\.0\.jar)
-- [Patchouli](https://modrinth.com/mod/nU0bVIaL) [1\.21\.1\-93\-NEOFORGE] by Vazkii (Patchouli\-1\.21\.1\-93\-NEOFORGE\.jar)
-- [Ping Wheel](https://modrinth.com/mod/QQXAdCzh) [1\.12\.1] by Luken, RXJpaw (Ping\-Wheel\-1\.12\.1\-neoforge\-1\.21\.1\.jar)
-- [Pipez](https://modrinth.com/mod/iRmWy6ga) [1\.21\.1\-1\.2\.19] by Max Henkel (pipez\-neoforge\-1\.21\.1\-1\.2\.19\.jar)
-- [Placebo](https://www.curseforge.com/projects/283644) [9\.9\.1] by Shadows\_of\_Fire (Placebo\-1\.21\.1\-9\.9\.1\.jar)
-- [Polymorph](https://www.curseforge.com/projects/388800) [1\.1\.0\+1\.21\.1] by Illusive Soulworks (polymorph\-neoforge\-1\.1\.0\+1\.21\.1\.jar)
-- [Portable Mobs](https://www.curseforge.com/projects/503922) [1\.2\.1] by Dremoline (portablemobs\-1\.2\.1\-neoforge\-mc1\.21\.jar)
-- [PortableSpawner](https://www.curseforge.com/projects/1083672) [1\.0\.0] by Shoqapik (portablespawner\-neoforge\-1\.21\.1\-1\.0\.0\.jar)
-- [Potentials](https://www.curseforge.com/projects/1165185) [0\.7\.1] by Fej1Fun (potentials\-neoforge\-1\.21\-0\.7\.1\.jar)
-- [Powah](https://modrinth.com/mod/KZO4S4DO) [6\.2\.8] by owmii,Technici4n,shartte (Powah\-6\.2\.8\.jar)
-- [PrickleMC](https://modrinth.com/mod/aaRl8GiW) [21\.1\.11] by Darkhax (prickle\-neoforge\-1\.21\.1\-21\.1\.11\.jar)
-- [Puzzles Lib](https://www.curseforge.com/projects/495476) [21\.1\.39] by Fuzs (PuzzlesLib\-v21\.1\.39\-1\.21\.1\-NeoForge\.jar)
-- [Railcraft Reborn](https://modrinth.com/mod/rO6kKst6) [1\.2\.10] by Sm0keySa1m0n, Edivad99 (railcraft\-reborn\-1\.21\.1\-1\.2\.10\.jar)
-- [Rechiseled](https://modrinth.com/mod/B0g2vT6l) [1\.2\.4] by SuperMartijn642 (rechiseled\-1\.2\.4\-neoforge\-mc1\.21\.jar)
-- [Redstone Pen](https://modrinth.com/mod/DwE83ioX) [1\.11\.42] by wilechaote (redstonepen\-1\.21\-neoforge\-1\.11\.42\.jar)
-- [Reese's Sodium Options](https://www.curseforge.com/projects/511319) [1\.8\.3\+mc1\.21\.4] by FlashyReese (reeses\-sodium\-options\-neoforge\-1\.8\.3\+mc1\.21\.4\.jar)
-- [Refined Storage](https://modrinth.com/mod/KDvYkUg3) [2\.0\.1] by Refined Mods (refinedstorage\-neoforge\-2\.0\.1\.jar)
-- [Refined Storage \- Curios Integration](https://modrinth.com/mod/s6zjL86N) [1\.0\.0] by Refined Mods (refinedstorage\-curios\-integration\-1\.0\.0\.jar)
-- [Refined Storage \- JEI Integration](https://modrinth.com/mod/VzR5wiLo) [1\.0\.0] by Refined Mods (refinedstorage\-jei\-integration\-neoforge\-1\.0\.0\.jar)
-- [Refined Storage \- Mekanism Integration](https://modrinth.com/mod/QHMDf0Sd) [1\.1\.1] by Refined Mods (refinedstorage\-mekanism\-integration\-1\.1\.1\.jar)
-- [Refined Storage \- Quartz Arsenal](https://modrinth.com/mod/gnwGOmBf) [1\.0\.6] by Refined Mods (refinedstorage\-quartz\-arsenal\-neoforge\-1\.0\.6\.jar)
-- [Refined Storage \- REI Integration](https://www.curseforge.com/projects/1230647) [1\.0\.0] by Refined Mods (refinedstorage\-rei\-integration\-neoforge\-1\.0\.0\.jar\.disabled)
-- [Regions Unexplored](https://www.curseforge.com/projects/659110) [0\.5\.6\.1] by UHQ\_Games, KirboSoftware (regions\_unexplored\-neoforge\-1\.21\.1\-0\.5\.6\.1\.jar)
-- [Regions Unexplored: Expansion](https://www.curseforge.com/projects/1287739) [1\.0\.1] by DropoutGuy (RUExpansion\-1\.0\.1\+1\.21\.1\.jar)
-- [Resourceful Lib](https://www.curseforge.com/projects/570073) [3\.0\.12] by ThatGravyBoat, Epic\_Oreo (resourcefullib\-neoforge\-1\.21\-3\.0\.12\.jar)
-- [Rhino](https://modrinth.com/mod/sk9knFPE) [2101\.2\.7\-build\.81] by latvian\.dev, Mozilla (rhino\-2101\.2\.7\-build\.81\.jar)
-- [Roughly Enough Items \(REI\)](https://www.curseforge.com/projects/310111) [16\.0\.799] by shedaniel (RoughlyEnoughItems\-16\.0\.799\-neoforge\.jar\.disabled)
-- [Roughly Enough Items Server Component \(REI\)](https://www.curseforge.com/projects/567899) [16\.0\.799] by shedaniel (RoughlyEnoughItems\-16\.0\.799\-server\-only\.jar\.disabled)
-- [Roughly Enough Professions](https://www.curseforge.com/projects/597988) [4\.0\.3] by Mrbysco, ShyNieke (RoughlyEnoughProfessions\-neoforge\-1\.21\.1\-4\.0\.3\.jar\.disabled)
-- [Saro's Road Blocks Mod](https://modrinth.com/mod/NnMIY8We) [4\.2] by Sarocesch (Saros\-Road\-Blocks\-Mod\-1\.21\.1\-NeoForge\-4\.2\.jar\.disabled)
-- [Saros Road Signs Mod](https://modrinth.com/mod/Ba3uA4qP) [4\.7] by Sarocesch (Saros\-Road\-Signs\-Mod\-1\.21\.1\-NeoForge\-4\.7\.jar\.disabled)
-- [Screenshot Viewer](https://modrinth.com/mod/laNoi025) [1\.3\.4] by LGatodu47 (screenshot\_viewer\-1\.3\.4\-neoforge\-mc1\.21\.1\.jar)
-- [Searchables](https://modrinth.com/mod/fuuu3xnx) [1\.0\.2] by Jaredlll08 (Searchables\-neoforge\-1\.21\.1\-1\.0\.2\.jar)
-- [SecurityCraft](https://modrinth.com/mod/v8jzRtAt) [1\.10\.1] by Geforce132, bl4ckscor3, Redstone\_Dubstep (\[1\.21\.1\] SecurityCraft v1\.10\.1\.jar)
-- [SignCopy](https://modrinth.com/mod/cK4nxndh) [2\.0\.2\+1\.21] by NotRyken (signcopy\-neoforge\-2\.0\.2\+1\.21\.jar)
-- [Simple Belts](https://www.curseforge.com/projects/1292980) [0\.2\.2] by Me\! (belts\-neoforge\-0\.2\.2\.jar)
-- [Sit](https://modrinth.com/mod/VKXzIykF) [1\.4] by bl4ckscor3 (sit\-1\.21\.1\-1\.4\.jar)
-- [Sodium](https://www.curseforge.com/projects/394468) [0\.6\.13\+mc1\.21\.1] by JellySquid \(jellysquid3\), IMS212 (sodium\-neoforge\-0\.6\.13\+mc1\.21\.1\.jar)
-- [Sodium Dynamic Lights](https://www.curseforge.com/projects/551736) [1\.0\.9] by toni, LambdAurora (sodiumdynamiclights\-neoforge\-1\.0\.10\-1\.21\.1\.jar)
-- [Sodium Extra](https://www.curseforge.com/projects/447673) [0\.6\.0\+mc1\.21\.1] by FlashyReese (sodium\-extra\-neoforge\-0\.6\.0\+mc1\.21\.1\.jar)
-- [Sodium Extras](https://www.curseforge.com/projects/558905) [1\.0\.7] by toni (sodiumextras\-neoforge\-1\.0\.8\-1\.21\.1\.jar)
-- [Sodium Options API](https://www.curseforge.com/projects/1103431) [1\.0\.10] by toni (sodiumoptionsapi\-neoforge\-1\.0\.10\-1\.21\.1\.jar)
-- [Solar Flux Reborn](https://modrinth.com/mod/4QG5lev4) [21\.1\.8] by Zeitheron (SolarFluxReborn\-1\.21\.1\-21\.1\.8\.jar)
-- [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) [3\.25\.39] by P3pp3rF1y, Ridanisaurus (sophisticatedbackpacks\-1\.21\.1\-3\.25\.39\.1665\.jar)
-- [Sophisticated Core](https://www.curseforge.com/projects/618298) [1\.4\.23] by P3pp3rF1y (sophisticatedcore\-1\.21\.1\-1\.4\.23\.1664\.jar)
-- [Sophisticated Storage](https://www.curseforge.com/projects/619320) [1\.5\.36] by P3pp3rF1y, Ridanisaurus (sophisticatedstorage\-1\.21\.1\-1\.5\.36\.1606\.jar)
-- [Sound Attract](https://www.curseforge.com/projects/1213051) [4\.1\.9] by Sylsatra (soundattract\-4\.1\.9\.jar)
-- [Sound Physics Remastered](https://www.curseforge.com/projects/535489) [1\.21\.1\-1\.5\.1] by Sonic Ether, vlad2305m, Max Henkel (sound\-physics\-remastered\-neoforge\-1\.21\.1\-1\.5\.1\.jar)
-- [Stellaris](https://www.curseforge.com/projects/1036270) [1\.4\.19] by The Stellaris Team (stellaris\-1\.21\-neoforge\-1\.4\.19\.jar)
-- [Structurize](https://www.curseforge.com/projects/298744) [1\.0\.822\-1\.21\.1\-snapshot] by LDT Team (structurize\-1\.0\.822\-1\.21\.1\-snapshot\.jar)
-- [SuperMartijn642's Config Library](https://modrinth.com/mod/LN9BxssP) [1\.1\.8] by SuperMartijn642 (supermartijn642configlib\-1\.1\.8\-neoforge\-mc1\.21\.jar)
-- [SuperMartijn642's Core Lib](https://modrinth.com/mod/rOUBggPv) [1\.1\.21] by SuperMartijn642 (supermartijn642corelib\-1\.1\.21\-neoforge\-mc1\.21\.jar)
-- [Supplementaries](https://www.curseforge.com/projects/412082) [1\.21\-3\.5\.34] by MehVahdJukaar, Plantkillable (supplementaries\-1\.21\-3\.5\.34\-neoforge\.jar)
-- TaCZ Pack Upgrader [2\.0\.0] by MUKSC (tacz\-pack\-upgrader\-2\.0\.0\.jar\.disabled)
-- [TenshiLib](https://www.curseforge.com/projects/312040) [1\.21\.1\-2\.2\.4\-neoforge] by Flemmli97 (tenshilib\-1\.21\.1\-2\.2\.4\-neoforge\.jar)
-- [TerraBlender](https://www.curseforge.com/projects/940057) [4\.1\.0\.8] by Adubbz (TerraBlender\-neoforge\-1\.21\.1\-4\.1\.0\.8\.jar)
-- Timeless & Classics Guns: Zero [1\.1\.7\-hotfix\-r4] by Serene Wave Studio \| Timeless Squad (tacz\-neoforge\-1\.21\.1\-1\.1\.7\-hotfix\-r4\.jar\.disabled)
-- [Titanium](https://www.curseforge.com/projects/287342) [4\.0\.42] by TheCodedOne, Buuz135 (titanium\-1\.21\-4\.0\.42\.jar)
-- [Toast Control](https://www.curseforge.com/projects/271740) [9\.0\.1] by Shadows\_of\_Fire (ToastControl\-1\.21\.1\-9\.0\.1\.jar)
-- [Tom's Peripherals](https://modrinth.com/mod/ljgxd2P8) [1\.3\.0] by tom5454 (toms\-peripherals\-1\.21\-1\.3\.0\.jar)
-- [Tom's Trading Network](https://modrinth.com/mod/x5iQ3NM5) [0\.3\.4] by tom5454 (toms\_trading\_network\-1\.21\-0\.3\.4\.jar)
-- [Tough Beginnings](https://www.curseforge.com/projects/884483) [1\.9\.4] by Jmods (tough\_beginnings\-1\.9\.4\-neoforge\-1\.21\.1\.jar\.disabled)
-- [Towntalk](https://www.curseforge.com/projects/900364) [1\.2\.0] by LDTTeam (towntalk\-1\.2\.0\.jar\.disabled)
-- [Trash Cans](https://modrinth.com/mod/4QrnfueM) [1\.0\.18\+c] by SuperMartijn642 (trashcans\-1\.0\.18c\-neoforge\-mc1\.21\.jar)
-- [True Darkness](https://www.curseforge.com/projects/1120802) [1\.1] by Grondag, Qsmium (darkness\-1\.1\.jar)
-- [TxniLib](https://www.curseforge.com/projects/1104882) [1\.0\.24] by Toni (txnilib\-neoforge\-1\.0\.24\-1\.21\.1\.jar)
-- [UI Library Mod](https://www.curseforge.com/projects/522992) [1\.0\.211\-1\.21\.1\-snapshot] by LDT Team (blockui\-1\.0\.211\-1\.21\.1\-snapshot\.jar)
-- [Ultimate Car Mod](https://modrinth.com/mod/DCPUF5Rv) [1\.21\.1\-1\.0\.46] by Max Henkel (car\-neoforge\-1\.21\.1\-1\.0\.46\.jar)
-- [Ultimate Pickaxes](https://modrinth.com/mod/dwWQ7RDK) [1\.0\.27] (ultimatepickaxes\-1\.0\.27\.jar)
-- [Ultimate Plane Mod](https://modrinth.com/mod/qLDTK94S) [1\.21\.1\-1\.5\.5] by Max Henkel (plane\-neoforge\-1\.21\.1\-1\.5\.5\.jar)
-- [Universal Enchants](https://www.curseforge.com/projects/593958) [21\.1\.6] by Fuzs (UniversalEnchants\-v21\.1\.6\-1\.21\.1\-NeoForge\.jar)
-- [Universal Grid](https://modrinth.com/mod/kpMfA312) [1\.21\.1\-0\.3\.0] by Ultramega (universalgrid\-neoforge\-1\.21\.1\-0\.3\.0\.jar)
-- [Villager Trading Plus](https://modrinth.com/mod/fRhq4ueb) [1\.1\+1\.21] by cassiancc (villager\-trading\-plus\-1\.1\+1\.21\.jar)
-- [Visual Workbench](https://www.curseforge.com/projects/500273) [21\.1\.1] by Fuzs (VisualWorkbench\-v21\.1\.1\-1\.21\.1\-NeoForge\.jar)
-- [Voltaic](https://www.curseforge.com/projects/1237904) [1\.0\.1\-2] by aurilisdev, skip999 (voltaic\-1\.21\.1\-1\.0\.1\-2\.jar)
-- [Waystones](https://www.curseforge.com/projects/245755) [21\.1\.29] by BlayTheNinth (waystones\-neoforge\-1\.21\.1\-21\.1\.29\.jar)
-- [What Are They Up To](https://www.curseforge.com/projects/945479) [1\.21\.0\-1\.2\.7] by Corosus (watut\-neoforge\-1\.21\.0\-1\.2\.7\.jar)
-- [WorldEdit](https://www.curseforge.com/projects/225608) [7\.3\.8\+6939\-7d32b45] by EngineHub (worldedit\-mod\-7\.3\.8\.jar)
-- [WorldEditCUI](https://www.curseforge.com/projects/1380388) [1\.21\.1\+02\-SNAPSHOT] by lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425 (WorldEditCUI\-NeoForge\-1\.21\.1\+02\-SNAPSHOT\.jar)
-- [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) [25\.3\.10] by xaero96 (xaerominimap\-neoforge\-1\.21\.1\-25\.3\.10\.jar)
-- [Xaero's World Map](https://modrinth.com/mod/NcUtCpym) [1\.40\.11] by xaero96 (xaeroworldmap\-neoforge\-1\.21\.1\-1\.40\.11\.jar)
-- [YUNG's API](https://www.curseforge.com/projects/1015100) [1\.21\.1\-NeoForge\-5\.1\.6] by YUNGNICKYOUNG (YungsApi\-1\.21\.1\-NeoForge\-5\.1\.6\.jar)
-- [YUNG's Better Caves](https://www.curseforge.com/projects/340583) [1\.21\.1\-NeoForge\-3\.1\.4] by YUNGNICKYOUNG (YungsBetterCaves\-1\.21\.1\-NeoForge\-3\.1\.4\.jar)
-- [YUNG's Better Desert Temples](https://www.curseforge.com/projects/1015114) [1\.21\.1\-NeoForge\-4\.1\.5] by YUNGNICKYOUNG, Tera (YungsBetterDesertTemples\-1\.21\.1\-NeoForge\-4\.1\.5\.jar)
-- [YUNG's Better Dungeons](https://www.curseforge.com/projects/1015112) [1\.21\.1\-NeoForge\-5\.1\.4] by YUNGNICKYOUNG, Acarii (YungsBetterDungeons\-1\.21\.1\-NeoForge\-5\.1\.4\.jar)
-- [YUNG's Better End Island](https://www.curseforge.com/projects/1015127) [1\.21\.1\-NeoForge\-3\.1\.2] by YUNGNICKYOUNG, Acarii (YungsBetterEndIsland\-1\.21\.1\-NeoForge\-3\.1\.2\.jar)
-- [YUNG's Better Jungle Temples](https://www.curseforge.com/projects/1015123) [1\.21\.1\-NeoForge\-3\.1\.2] by YUNGNICKYOUNG, Tera (YungsBetterJungleTemples\-1\.21\.1\-NeoForge\-3\.1\.2\.jar)
-- [YUNG's Better Mineshafts](https://www.curseforge.com/projects/1015096) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG (YungsBetterMineshafts\-1\.21\.1\-NeoForge\-5\.1\.1\.jar)
-- [YUNG's Better Nether Fortresses](https://www.curseforge.com/projects/1015118) [1\.21\.1\-NeoForge\-3\.1\.5] by YUNGNICKYOUNG, Acarii (YungsBetterNetherFortresses\-1\.21\.1\-NeoForge\-3\.1\.5\.jar)
-- [YUNG's Better Ocean Monuments](https://www.curseforge.com/projects/1015115) [1\.21\.1\-NeoForge\-4\.1\.2] by YUNGNICKYOUNG, Tera (YungsBetterOceanMonuments\-1\.21\.1\-NeoForge\-4\.1\.2\.jar)
-- [YUNG's Better Strongholds](https://www.curseforge.com/projects/1015105) [1\.21\.1\-NeoForge\-5\.1\.3] by YUNGNICKYOUNG, Acarii (YungsBetterStrongholds\-1\.21\.1\-NeoForge\-5\.1\.3\.jar)
-- [YUNG's Better Witch Huts](https://www.curseforge.com/projects/1015144) [1\.21\.1\-NeoForge\-4\.1\.1] by YUNGNICKYOUNG, Acarii (YungsBetterWitchHuts\-1\.21\.1\-NeoForge\-4\.1\.1\.jar)
-- [YUNG's Bridges](https://www.curseforge.com/projects/1015149) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG (YungsBridges\-1\.21\.1\-NeoForge\-5\.1\.1\.jar)
-- [YUNG's Cave Biomes](https://www.curseforge.com/projects/1111586) [1\.21\.1\-NeoForge\-3\.1\.1] by YUNGNICKYOUNG, HellionGames, Sully, LudoCrypt, Jasmine, K\.jpg, Neko, Frenderman, Refresh Studios (YungsCaveBiomes\-1\.21\.1\-NeoForge\-3\.1\.1\.jar)
-- [YUNG's Extras](https://www.curseforge.com/projects/1015146) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG, Acarii (YungsExtras\-1\.21\.1\-NeoForge\-5\.1\.1\.jar)
-- [Yet Another World Protector](https://modrinth.com/mod/py6EMmAJ) [0\.6\.2\-beta1] by Z0rdak (yawp\-1\.21\.1\-neoforge\-0\.6\.2\-beta1\.jar)
-- [Zero CORE 2](https://modrinth.com/mod/rHpb85Mf) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki (ZeroCore2\-1\.21\.1\-2\.4\.9\.jar)
-- [\[Let's Do\] Wilder Nature](https://www.curseforge.com/projects/1071657) [1\.1\.3] by satisfy, jason13 (letsdo\-wildernature\-neoforge\-1\.1\.3\.jar)
-- [e4mc](https://modrinth.com/mod/qANg5Jrr) [6\.1\.0] by skyevg (e4mc\-neoforge\-6\.1\.0\.jar)
-- [iChunUtil](https://modrinth.com/mod/W6ROj0Hl) [1\.0\.3] by iChun (iChunUtil\-1\.21\-NeoForge\-1\.0\.3\.jar)
-- kotlinforforge\-5\.10\.0\-all (kotlinforforge\-5\.10\.0\-all\.jar)
+
+- [Iris](https://www.curseforge.com/projects/455508) [1\.8\.12\-snapshot\+mc1\.21\.1\-local] by coderbot, IMS212
+- [Iron Chests](https://www.curseforge.com/projects/228756) [1\.21\-neoforge\-16\.0\.7] by cpw, alexbegt, progwml6
+- [Iron Furnaces](https://modrinth.com/mod/yPlaLxD1) [4\.3\.2] by Qelifern \(pizzaatime\), XenoMustache
+- [Iron Ladders](https://modrinth.com/mod/tWPvfGAB) [3\.0\.01] by Nine
+- [JEI Integration Reborn](https://modrinth.com/mod/hh0hqGM2) [1\.0\.2] by Error1015
+- [Jade](https://modrinth.com/mod/nvQzSEkH) [15\.10\.5\+neoforge] by Snownee
+- [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [19\.27\.0\.340] by mezz
+- [Just Hammers](https://modrinth.com/mod/edU0NbZZ) [21\.1\.4] by ErrorMikey
+- [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [NrSebcsG]
+- [KubeJS](https://modrinth.com/mod/umyGl7zF) [2101\.7\.2\-build\.348] by latvian\.dev
+- [Legendary Survival Overhaul](https://www.curseforge.com/projects/840254) [2\.3\.24\.6] by Sfiomn
+- [Light Overlay](https://www.curseforge.com/projects/325492) [12\.0\.0] by shedaniel
+- [Lithium](https://modrinth.com/mod/gvQqBUqZ) [0\.15\.3\+mc1\.21\.1] by 2No2Name, JellySquid
+- [Lithostitched](https://www.curseforge.com/projects/936015) [1\.5\.2] by Apollo
+- [Lootr](https://modrinth.com/mod/EltpO5cN) [1\.21\.1\-1\.11\.37\.118] by Noobanidus
+- [Macaw's Bridges](https://modrinth.com/mod/GURcjz8O) [3\.1\.2] by Sketch Macaw & Peachy Macaw
+- [Macaw's Doors](https://modrinth.com/mod/kNxa8z3e) [1\.1\.5] by Sketch Macaw & Sketch Peachy
+- [Macaw's Fences and Walls](https://modrinth.com/mod/GmwLse2I) [1\.2\.1] by Sketch Macaw & Peachy Macaw
+- [Macaw's Furniture](https://modrinth.com/mod/dtWC90iB) [3\.4\.1] by Sketch Macaw
+- [Macaw's Lights and Lamps](https://modrinth.com/mod/w4an97C2) [1\.1\.5] by Sketch Macaw & Peachy Macaw
+- [Macaw's Paintings](https://modrinth.com/mod/okE6QVAY) [1\.1\.0] by Art made by Peachy, coded by Sketch Macaw
+- [Macaw's Paths and Pavings](https://modrinth.com/mod/VRLhWB91) [1\.1\.1] by Sketch Macaw & Peachy Macaw
+- [Macaw's Roofs](https://modrinth.com/mod/B8jaH3P1) [2\.3\.2] by Sketch Macaw & Sketch Peachy
+- [Macaw's Stairs and Balconies](https://modrinth.com/mod/iP3wH1ha) [1\.0\.2] by Sketch Macaw & Sketch Peachy
+- [Macaw's Trapdoors](https://modrinth.com/mod/n2fvCDlM) [1\.1\.5] by Sketch Macaw & Peachy Macaw
+- [Mekanism](https://modrinth.com/mod/Ce6I4WUE) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
+- [Mekanism Covers](https://modrinth.com/mod/E3sGVcD8) [1\.3\-BETA\+1\.21] by D4rkness\_King
+- [Mekanism: Generators](https://modrinth.com/mod/OFVYKsAk) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
+- [Mekanism: Tools](https://modrinth.com/mod/tqQpq1lt) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
+- [MetalBarrels](https://modrinth.com/mod/Zdp9LMYf) [7] by Tfarcenim
+- [MidnightLib](https://www.curseforge.com/projects/488090) [1\.9\.2] by TeamMidnightDust, Motschen
+- [MineColonies](https://www.curseforge.com/projects/245506) [1\.1\.1300\-1\.21\.1\-snapshot] by LDT Team
+- [Mob Catcher](https://www.curseforge.com/projects/498389) [1\.5\.4] by Kevin Pugh
+- [Mob Grinding Utils](https://www.curseforge.com/projects/254241) [1\.1\.10\+mc1\.21\.1] by vadis365, flanks255
+- [ModernFix](https://www.curseforge.com/projects/790626) [5\.25\.1\+mc1\.21\.1] by embeddedt
+- [Modular Force Fields](https://www.curseforge.com/projects/322896) [0\.4\.0\-1] by aurilisdev
+- [Moog's Structure Lib](https://www.curseforge.com/projects/1337167) [1\.1\.0\-1\.21\-1\.21\.1] by FinnDog
+- [MoogsEndStructures](https://www.curseforge.com/projects/892382) [2\.0\.0] by FinnDog
+- [Moonlight Lib](https://www.curseforge.com/projects/499980) [1\.21\-2\.29\.32] by MehVahdJukaar
+- [More Culling](https://www.curseforge.com/projects/630104) [1\.0\.6] by FX \- PR0CESS, 1Foxy2
+- [More Delight](https://www.curseforge.com/projects/977515) [25\.07\.28a\-1\.21\-neoforge] by Axperty
+- [More Functional Storage](https://www.curseforge.com/projects/1166695) [1\.2\.3] by Matyrobbrt
+- [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) [2\.26\.1] by Ivan Molodetskikh \(YaLTeR\)
+- [Moving Elevators](https://modrinth.com/mod/9KZOe6HD) [1\.4\.12] by SuperMartijn642
+- [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/projects/897116) [1\.0\.22] by MrCrayfish
+- [Multi\-Piston](https://www.curseforge.com/projects/303278) [1\.2\.58\-1\.21\.1] by Let's Dev Together Team
+- [Mysterious Mountain Lib](https://www.curseforge.com/projects/368098) [1\.2\.15\-1\.21\.1] by Syameimaru Zheng
+- [Name Tag \(Crafting\)](https://modrinth.com/mod/EYCl3WzU) [1\-v\.1\.1\.0] by Jodek
+- [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude
+- [NetherPortalFix](https://modrinth.com/mod/nPZr02ET) [21\.1\.1] by BlayTheNinth
+- [No Chat Reports](https://www.curseforge.com/projects/634062) [1\.21\.1\-v2\.9\.1] by Aizistral
+- [No Chat Restrictions](https://www.curseforge.com/projects/1442925) [1\.21\.11\-v1\.0\.0] by Aizistral
+- [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+1\.21\.1] by Fudge
+- [Nuclear Science](https://www.curseforge.com/projects/318646) [0\.8\.0\-1] by aurilisdev, skip999
+- [Nyf's Spiders](https://www.curseforge.com/projects/686058) [2\.3\.2] by Nyfaria
+- [Observable](https://modrinth.com/mod/VYRu7qmG) [5\.4\.4] by tasgon
+- [Ok Zoomer](https://www.curseforge.com/projects/354047) [10\.0\.0\-beta\.13] by Ennui Langeweile and Up
+- [OpenLoader](https://modrinth.com/mod/KwWsINvD) [21\.1\.5] by Darkhax
+- [Ore Harvester](https://modrinth.com/mod/Xiv4r347) [1\.5] by Rick South
+- [Ore Vein Miner](https://www.curseforge.com/projects/1357245) [1\.2] by quillphen
+- [Overflowing Bars](https://modrinth.com/mod/XD7XOrAF) [21\.1\.1] by Fuzs
+- [Panda's Falling Trees](https://modrinth.com/mod/i2kUe4lq) [0\.14\.0] by The Panda Oliver
+- [PandaLib](https://modrinth.com/mod/mEEGbEIu) [0\.6\.0] by The Panda Oliver
+- [Patchouli](https://modrinth.com/mod/nU0bVIaL) [1\.21\.1\-93\-NEOFORGE] by Vazkii
+- [Ping Wheel](https://modrinth.com/mod/QQXAdCzh) [1\.12\.1] by Luken, RXJpaw
+- [Pipez](https://modrinth.com/mod/iRmWy6ga) [1\.21\.1\-1\.2\.19] by Max Henkel
+- [Placebo](https://www.curseforge.com/projects/283644) [9\.9\.1] by Shadows\_of\_Fire
+- [Polymorph](https://www.curseforge.com/projects/388800) [1\.1\.0\+1\.21\.1] by Illusive Soulworks
+- [Portable Crafting](https://modrinth.com/mod/qmVRzDCY) [3\.0\.5\+1\.21] by Sisby folk
+- [Portable Mobs](https://www.curseforge.com/projects/503922) [1\.2\.1] by Dremoline
+- [PortableSpawner](https://www.curseforge.com/projects/1083672) [1\.0\.0] by Shoqapik
+- [Potentials](https://www.curseforge.com/projects/1165185) [0\.7\.1] by Fej1Fun
+- [Powah](https://modrinth.com/mod/KZO4S4DO) [6\.2\.8] by owmii,Technici4n,shartte
+- [PrickleMC](https://modrinth.com/mod/aaRl8GiW) [21\.1\.11] by Darkhax
+- [Puzzles Lib](https://www.curseforge.com/projects/495476) [21\.1\.39] by Fuzs
+- [Quark](https://modrinth.com/mod/qnQsVE2z) [4\.1\-476] by Vazkii, WireSegal, MCVinnyq, Sully
+- [Railcraft Reborn](https://modrinth.com/mod/rO6kKst6) [1\.2\.10] by Sm0keySa1m0n, Edivad99
+- [Rechiseled](https://modrinth.com/mod/B0g2vT6l) [1\.2\.4] by SuperMartijn642
+- [Redstone Pen](https://modrinth.com/mod/DwE83ioX) [1\.11\.42] by wilechaote
+- [Reese's Sodium Options](https://www.curseforge.com/projects/511319) [1\.8\.3\+mc1\.21\.4] by FlashyReese
+- [Refined Storage](https://modrinth.com/mod/KDvYkUg3) [2\.0\.1] by Refined Mods
+- [Refined Storage \- Curios Integration](https://modrinth.com/mod/s6zjL86N) [1\.0\.0] by Refined Mods
+- [Refined Storage \- JEI Integration](https://modrinth.com/mod/VzR5wiLo) [1\.0\.0] by Refined Mods
+- [Refined Storage \- Mekanism Integration](https://modrinth.com/mod/QHMDf0Sd) [1\.1\.1] by Refined Mods
+- [Refined Storage \- Quartz Arsenal](https://modrinth.com/mod/gnwGOmBf) [1\.0\.6] by Refined Mods
+- [Refined Storage \- REI Integration](https://www.curseforge.com/projects/1230647) [1\.0\.0] by Refined Mods
+- [Regions Unexplored](https://www.curseforge.com/projects/659110) [0\.5\.6\.1] by UHQ\_Games, KirboSoftware
+- [Regions Unexplored: Expansion](https://www.curseforge.com/projects/1287739) [1\.0\.1] by DropoutGuy
+- [Resourceful Lib](https://www.curseforge.com/projects/570073) [3\.0\.12] by ThatGravyBoat, Epic\_Oreo
+- [Rhino](https://modrinth.com/mod/sk9knFPE) [2101\.2\.7\-build\.81] by latvian\.dev, Mozilla
+- [Sable](https://modrinth.com/mod/T9PomCSv) [1\.1\.3] by RyanHCode
+- [Screenshot Viewer](https://modrinth.com/mod/laNoi025) [1\.3\.4] by LGatodu47
+- [Searchables](https://modrinth.com/mod/fuuu3xnx) [1\.0\.2] by Jaredlll08
+- [SecurityCraft](https://modrinth.com/mod/v8jzRtAt) [1\.10\.1] by Geforce132, bl4ckscor3, Redstone\_Dubstep
+- [SignCopy](https://modrinth.com/mod/cK4nxndh) [2\.0\.2\+1\.21] by NotRyken
+- [Simple Belts](https://www.curseforge.com/projects/1292980) [0\.2\.2] by Me\!
+- [Sit](https://modrinth.com/mod/VKXzIykF) [1\.4] by bl4ckscor3
+- [Snad](https://modrinth.com/mod/z2LdIAgk) [21\.1\.1] by RoBrit
+- [Sodium](https://www.curseforge.com/projects/394468) [0\.6\.13\+mc1\.21\.1] by JellySquid \(jellysquid3\), IMS212
+- [Sodium Dynamic Lights](https://www.curseforge.com/projects/551736) [1\.0\.9] by toni, LambdAurora
+- [Sodium Extra](https://www.curseforge.com/projects/447673) [0\.6\.0\+mc1\.21\.1] by FlashyReese
+- [Sodium Extras](https://www.curseforge.com/projects/558905) [1\.0\.7] by toni
+- [Sodium Options API](https://www.curseforge.com/projects/1103431) [1\.0\.10] by toni
+- [Solar Flux Reborn](https://modrinth.com/mod/4QG5lev4) [21\.1\.8] by Zeitheron
+- [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) [3\.25\.39] by P3pp3rF1y, Ridanisaurus
+- [Sophisticated Core](https://www.curseforge.com/projects/618298) [1\.4\.23] by P3pp3rF1y
+- [Sophisticated Storage](https://www.curseforge.com/projects/619320) [1\.5\.36] by P3pp3rF1y, Ridanisaurus
+- [Sound Attract](https://www.curseforge.com/projects/1213051) [4\.1\.9] by Sylsatra
+- [Sound Physics Remastered](https://www.curseforge.com/projects/535489) [1\.21\.1\-1\.5\.1] by Sonic Ether, vlad2305m, Max Henkel
+- [Stellaris](https://www.curseforge.com/projects/1036270) [1\.4\.19] by The Stellaris Team
+- [Sticky Enchanting Lapis](https://modrinth.com/mod/tH1zAs3C) [1\.5] by Rick South
+- [Structurize](https://www.curseforge.com/projects/298744) [1\.0\.822\-1\.21\.1\-snapshot] by LDT Team
+- [SuperMartijn642's Config Library](https://modrinth.com/mod/LN9BxssP) [1\.1\.8] by SuperMartijn642
+- [SuperMartijn642's Core Lib](https://modrinth.com/mod/rOUBggPv) [1\.1\.21] by SuperMartijn642
+- [Supplementaries](https://www.curseforge.com/projects/412082) [1\.21\-3\.5\.34] by MehVahdJukaar, Plantkillable
+- TaCZ Pack Upgrader [2\.0\.0] by MUKSC
+- [TenshiLib](https://www.curseforge.com/projects/312040) [1\.21\.1\-2\.2\.4\-neoforge] by Flemmli97
+- [TerraBlender](https://www.curseforge.com/projects/940057) [4\.1\.0\.8] by Adubbz
+- Timeless & Classics Guns: Zero [1\.1\.7\-hotfix\-r4] by Serene Wave Studio \| Timeless Squad
+- [Titanium](https://www.curseforge.com/projects/287342) [4\.0\.42] by TheCodedOne, Buuz135
+- [Toast Control](https://www.curseforge.com/projects/271740) [9\.0\.1] by Shadows\_of\_Fire
+- [Tom's Peripherals](https://modrinth.com/mod/ljgxd2P8) [1\.3\.0] by tom5454
+- [Tom's Trading Network](https://modrinth.com/mod/x5iQ3NM5) [0\.3\.4] by tom5454
+- [Too Fast](https://www.curseforge.com/projects/550678) [0\.4\.3\.6] by Noobanidus
+- [Tough Beginnings](https://www.curseforge.com/projects/884483) [1\.9\.4] by Jmods
+- [Towntalk](https://www.curseforge.com/projects/900364) [1\.2\.0] by LDTTeam
+- [Trash Cans](https://modrinth.com/mod/4QrnfueM) [1\.0\.18\+c] by SuperMartijn642
+- [True Darkness](https://www.curseforge.com/projects/1120802) [1\.1] by Grondag, Qsmium
+- [TxniLib](https://www.curseforge.com/projects/1104882) [1\.0\.24] by Toni
+- [UI Library Mod](https://www.curseforge.com/projects/522992) [1\.0\.211\-1\.21\.1\-snapshot] by LDT Team
+- [Ultimate Car Mod](https://modrinth.com/mod/DCPUF5Rv) [1\.21\.1\-1\.0\.46] by Max Henkel
+- [Ultimate Pickaxes](https://modrinth.com/mod/dwWQ7RDK) [1\.0\.27]
+- [Ultimate Plane Mod](https://modrinth.com/mod/qLDTK94S) [1\.21\.1\-1\.5\.5] by Max Henkel
+- [Underground Village, Stoneholm](https://modrinth.com/mod/KmyhssPl) [1\.5\.7] by Reggarf
+- [Universal Enchants](https://www.curseforge.com/projects/593958) [21\.1\.6] by Fuzs
+- [Universal Grid](https://modrinth.com/mod/kpMfA312) [1\.21\.1\-0\.3\.0] by Ultramega
+- [Villager Trading Plus](https://modrinth.com/mod/fRhq4ueb) [1\.1\+1\.21] by cassiancc
+- [Visual Workbench](https://www.curseforge.com/projects/500273) [21\.1\.1] by Fuzs
+- [Voltaic](https://www.curseforge.com/projects/1237904) [1\.0\.1\-2] by aurilisdev, skip999
+- [Waystones](https://www.curseforge.com/projects/245755) [21\.1\.29] by BlayTheNinth
+- [What Are They Up To](https://www.curseforge.com/projects/945479) [1\.21\.0\-1\.2\.7] by Corosus
+- [WorldEdit](https://www.curseforge.com/projects/225608) [7\.3\.8\+6939\-7d32b45] by EngineHub
+- [WorldEditCUI](https://www.curseforge.com/projects/1380388) [1\.21\.1\+02\-SNAPSHOT] by lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425
+- [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) [25\.3\.10] by xaero96
+- [Xaero's World Map](https://modrinth.com/mod/NcUtCpym) [1\.40\.11] by xaero96
+- [XyCraft Core](https://www.curseforge.com/projects/653786) [0\.7\.53] by Soaryn
+- [XyCraft Machines](https://www.curseforge.com/projects/653791) [0\.7\.53] by Soaryn
+- [XyCraft World](https://www.curseforge.com/projects/653789) [0\.7\.53] by Soaryn
+- [YUNG's API](https://www.curseforge.com/projects/1015100) [1\.21\.1\-NeoForge\-5\.1\.6] by YUNGNICKYOUNG
+- [YUNG's Better Caves](https://www.curseforge.com/projects/340583) [1\.21\.1\-NeoForge\-3\.1\.4] by YUNGNICKYOUNG
+- [YUNG's Better Desert Temples](https://www.curseforge.com/projects/1015114) [1\.21\.1\-NeoForge\-4\.1\.5] by YUNGNICKYOUNG, Tera
+- [YUNG's Better Dungeons](https://www.curseforge.com/projects/1015112) [1\.21\.1\-NeoForge\-5\.1\.4] by YUNGNICKYOUNG, Acarii
+- [YUNG's Better End Island](https://www.curseforge.com/projects/1015127) [1\.21\.1\-NeoForge\-3\.1\.2] by YUNGNICKYOUNG, Acarii
+- [YUNG's Better Jungle Temples](https://www.curseforge.com/projects/1015123) [1\.21\.1\-NeoForge\-3\.1\.2] by YUNGNICKYOUNG, Tera
+- [YUNG's Better Mineshafts](https://www.curseforge.com/projects/1015096) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG
+- [YUNG's Better Nether Fortresses](https://www.curseforge.com/projects/1015118) [1\.21\.1\-NeoForge\-3\.1\.5] by YUNGNICKYOUNG, Acarii
+- [YUNG's Better Ocean Monuments](https://www.curseforge.com/projects/1015115) [1\.21\.1\-NeoForge\-4\.1\.2] by YUNGNICKYOUNG, Tera
+- [YUNG's Better Strongholds](https://www.curseforge.com/projects/1015105) [1\.21\.1\-NeoForge\-5\.1\.3] by YUNGNICKYOUNG, Acarii
+- [YUNG's Better Witch Huts](https://www.curseforge.com/projects/1015144) [1\.21\.1\-NeoForge\-4\.1\.1] by YUNGNICKYOUNG, Acarii
+- [YUNG's Bridges](https://www.curseforge.com/projects/1015149) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG
+- [YUNG's Cave Biomes](https://www.curseforge.com/projects/1111586) [1\.21\.1\-NeoForge\-3\.1\.1] by YUNGNICKYOUNG, HellionGames, Sully, LudoCrypt, Jasmine, K\.jpg, Neko, Frenderman, Refresh Studios
+- [YUNG's Extras](https://www.curseforge.com/projects/1015146) [1\.21\.1\-NeoForge\-5\.1\.1] by YUNGNICKYOUNG, Acarii
+- [Yet Another World Protector](https://modrinth.com/mod/py6EMmAJ) [0\.6\.2\-beta1] by Z0rdak
+- [Zero CORE 2](https://modrinth.com/mod/rHpb85Mf) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki
+- [Zeta](https://modrinth.com/mod/MVARlG2f) [1\.1\-39] by Vazkii, quat, IThundxr, Siuol, wiresegal, MehVahdJukaar
+- [\[Let's Do\] Wilder Nature](https://www.curseforge.com/projects/1071657) [1\.1\.3] by satisfy, jason13
+- [e4mc](https://modrinth.com/mod/qANg5Jrr) [6\.1\.0] by skyevg
+- [iChunUtil](https://modrinth.com/mod/W6ROj0Hl) [1\.0\.3] by iChun
+- kotlinforforge\-5\.10\.0\-all
 - [libIPN](https://www.curseforge.com/projects/679177) [6\.6\.1] by Mirinimi
- (libIPN\-neoforge\-1\.21\.1\-6\.6\.1\.jar)
-- [neoessentials](https://modrinth.com/mod/yiaK4SZh) [1\.0\.2\.5] by MrWhiteFlamesYT (neoessentials\-1\.0\.2\.5\+build\.1074\.jar\.disabled)
-- [no attack cooldown \- damage delay](https://www.curseforge.com/projects/981049) [9] by Quantum\_mutnauQ (no\_attack\_cooldown\_damage\_delay 1\.21\.1 \- 1\.21\.6 V9\.jar)
-- [spark](https://www.curseforge.com/projects/361579) [1\.10\.124] by Luck (spark\-1\.10\.124\-neoforge\.jar)
-- [wthit](https://www.curseforge.com/projects/455982) [12\.10\.2] by deirn, TehNut, ProfMobius (wthit\-1\.21\.1\-neo\-12\.10\.2\.jar\.disabled)
+
+- [neoessentials](https://modrinth.com/mod/yiaK4SZh) [1\.0\.2\.5] by MrWhiteFlamesYT
+- [no attack cooldown \- damage delay](https://www.curseforge.com/projects/981049) [9] by Quantum\_mutnauQ
+- [spark](https://www.curseforge.com/projects/361579) [1\.10\.124] by Luck
+- [wthit](https://www.curseforge.com/projects/455982) [12\.10\.2] by deirn, TehNut, ProfMobius
+
 </details>
 
 ---
