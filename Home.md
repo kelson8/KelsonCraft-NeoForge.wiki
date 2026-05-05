@@ -28,6 +28,7 @@ List of mods
   I used the "export modlist" feature in Prism Launcher to generate this, this would've helped out so much before.
 I have no idea how I missed that feature.
 
+
 - [3d\-Skin\-Layers](https://www.curseforge.com/projects/521480) [1\.9\.2] by tr7zw
 - [AE Omni Cells](https://modrinth.com/mod/RYE1pYyr) [1\.1\.2] by Frostbite\(Code\), MHanHanBing\(Art\)
 - [AE2WTLib](https://modrinth.com/mod/pNabrMMw) [19\.4\.1] by mari\_023, Ridanisaurus
@@ -45,8 +46,8 @@ I have no idea how I missed that feature.
 - [Aquaculture Delight](https://www.curseforge.com/projects/961988) [1\.1\.0] by NoCube
 - [Architectury](https://www.curseforge.com/projects/419699) [13\.0\.8] by shedaniel
 - [Athena](https://www.curseforge.com/projects/841890) [4\.0\.2] by ThatGravyBoat
-- Bad Packets [0\.8\.2] by deirn
-- [BadOptimizations](https://modrinth.com/mod/badoptimizations/) [2\.4\.0] by Thosea
+- [Bad Packets](https://modrinth.com/mod/ftdbN0KK) [0\.8\.2] by deirn
+- [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) [2\.4\.0] by Thosea
 - [Balm](https://www.curseforge.com/projects/531761) [21\.0\.56] by BlayTheNinth
 - [Better Advancements](https://www.curseforge.com/projects/272515) [0\.4\.3\.21] by way2muchnoise
 - [Better Animations Collection](https://www.curseforge.com/projects/323976) [21\.1\.1] by KodaichiZero, Fuzs
@@ -82,24 +83,24 @@ I have no idea how I missed that feature.
 - [Crash Assistant](https://modrinth.com/mod/ix1qq8Ux) [1\.11\.8] by KostromDan
 - [Crash Utilities](https://www.curseforge.com/projects/371813) [9\.0\.4] by Darkere
 - [Create](https://modrinth.com/mod/LNytGWDc) [6\.0\.10] by simibubi
-- [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) [1\.1\.3] by Simulated Team
+- [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) [1\.2\.1] by Simulated Team
 - [Create Crafts & Additions](https://modrinth.com/mod/kU1G12Nn) [1\.5\.10] by MRH0
-- [Create Deco](https://modrinth.com/mod/sMvUb4Rb) [2\.1\.2] by Kayla, Talrey, Ordana, Cassian
+- [Create Deco](https://modrinth.com/mod/sMvUb4Rb) [2\.1\.3] by Kayla, Talrey, Ordana, Cassian
 - [Create Hypertube](https://modrinth.com/mod/ATDdrG1y) [0\.4\.0\-COMPAT] by Rok
-- [Create Railways Navigator](https://modrinth.com/mod/Dq3STxps) [1\.21\.1\-alpha\-0\.9\.0\-C6] by MrJulsen
+- [Create Railways Navigator](https://modrinth.com/mod/Dq3STxps) [1\.21\.1\-beta\-0\.9\.0\-C6] by MrJulsen
 - [Create Simple Generator](https://www.curseforge.com/projects/1236032) [1\.0\.8\-1\.21\.1] by LD\_Anvil
 - [Create Track Map](https://modrinth.com/mod/NHRXB9Bi) [2\.1] by LittleChaSiu, AyOhEe
 - [Create cobblestone](https://modrinth.com/mod/ihpnEd80) [1\.4\.9\+neoforge\-1\.21\.1\-130] by MrStickyPiston
 - [Create: Additional Logistics](https://modrinth.com/mod/CZaz7aje) [1\.4\.5] by Khloe Leclair
 - [Create: CC Total Logistics](https://modrinth.com/mod/FuyTRq2g) [0\.3\.6] by xenonli \(xeli\)
 - [Create: Copycats\+](https://modrinth.com/mod/UT2M39wf) [3\.0\.4\+mc\.1\.21\.1\-neoforge] by Lysine, Bennyboy1695, Redcat\_XVIII
-- [Create: Dragons Plus](https://modrinth.com/mod/dzb1a5WV) [1\.8\.7] by DragonsPlus
-- [Create: Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [2\.3\.0] by DragonsPlus
+- [Create: Dragons Plus](https://modrinth.com/mod/dzb1a5WV) [1\.10\.0b] by DragonsPlus
+- [Create: Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [2\.3\.1] by DragonsPlus
 - [Create: Escalated](https://www.curseforge.com/projects/1260145) [1\.2\.1] by rbasamoyai
 - [Create: New Age](https://www.curseforge.com/projects/905861) [1\.1\.7c\+mc1\.21\.1] by Antarctic Gardens
-- [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.19\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
-- [Create: Power Grid](https://www.curseforge.com/projects/1321420) [0\.5\.4] by patryk3211, Da\-Negy, rvndm, casvara
-- [Create: Solar Powered](https://www.curseforge.com/projects/1498600) [1\.2\.5] by HachiroUwU
+- [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.20\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
+- [Create: Power Grid](https://www.curseforge.com/projects/1321420) [0\.5\.5\.1] by patryk3211, Da\-Negy, rvndm, casvara
+- [Create: Solar Powered](https://www.curseforge.com/projects/1498600) [1\.2\.7] by HachiroUwU
 - [Create: Steam 'n' Rails 1\.21\.1](https://modrinth.com/mod/L3Jv0QZI) [0\.2\.0\-beta\.2\+neoforge\-mc1\.21\.1] by PoppyBlossom, Chameleon538, gblfxt
 - [Create: The Factory Must Grow](https://www.curseforge.com/projects/693815) [1\.2\.0] by DrMangoTea, Pepa, Luna
 - [Create: Trading Floor](https://modrinth.com/mod/WROfLLvn) [3\.0\.16] by Cake, Tazer
@@ -196,7 +197,6 @@ I have no idea how I missed that feature.
 - [Mekanism](https://modrinth.com/mod/Ce6I4WUE) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [Mekanism Covers](https://modrinth.com/mod/E3sGVcD8) [1\.3\-BETA\+1\.21] by D4rkness\_King
 - [Mekanism: Generators](https://modrinth.com/mod/OFVYKsAk) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
-- [Mekanism: Tools](https://modrinth.com/mod/tqQpq1lt) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [MetalBarrels](https://modrinth.com/mod/Zdp9LMYf) [7] by Tfarcenim
 - [MidnightLib](https://www.curseforge.com/projects/488090) [1\.9\.2] by TeamMidnightDust, Motschen
 - [Mob Catcher](https://www.curseforge.com/projects/498389) [1\.5\.4] by Kevin Pugh
@@ -252,7 +252,7 @@ I have no idea how I missed that feature.
 - [Regions Unexplored: Expansion](https://www.curseforge.com/projects/1287739) [1\.0\.1] by DropoutGuy
 - [Resourceful Lib](https://www.curseforge.com/projects/570073) [3\.0\.12] by ThatGravyBoat, Epic\_Oreo
 - [Rhino](https://modrinth.com/mod/sk9knFPE) [2101\.2\.7\-build\.81] by latvian\.dev, Mozilla
-- [Sable](https://modrinth.com/mod/T9PomCSv) [1\.1\.3] by RyanHCode
+- [Sable](https://modrinth.com/mod/T9PomCSv) [1\.2\.2] by RyanHCode
 - [Saturn](https://modrinth.com/mod/2eT495vq) [0\.1\.5] by AbdElAziz
 - [Screenshot Viewer](https://modrinth.com/mod/laNoi025) [1\.3\.4] by LGatodu47
 - [Searchables](https://modrinth.com/mod/fuuu3xnx) [1\.0\.2] by Jaredlll08
@@ -322,6 +322,7 @@ I have no idea how I missed that feature.
 - [Zero CORE 2](https://modrinth.com/mod/rHpb85Mf) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki
 - [Zeta](https://modrinth.com/mod/MVARlG2f) [1\.1\-39] by Vazkii, quat, IThundxr, Siuol, wiresegal, MehVahdJukaar
 - [\[Let's Do\] Wilder Nature](https://www.curseforge.com/projects/1071657) [1\.1\.3] by satisfy, jason13
+- [craftingrecipeexporter](https://www.curseforge.com/projects/1194641) [1\.0\.0]
 - [e4mc](https://modrinth.com/mod/qANg5Jrr) [6\.1\.0] by skyevg
 - [iChunUtil](https://modrinth.com/mod/W6ROj0Hl) [1\.0\.3] by iChun
 - kotlinforforge\-5\.10\.0\-all
