@@ -100,6 +100,7 @@ I have no idea how I missed that feature.
 - [Create: New Age](https://www.curseforge.com/projects/905861) [1\.1\.7c\+mc1\.21\.1] by Antarctic Gardens
 - [Create: Numismatics](https://modrinth.com/mod/Jdbbtt0i) [1\.0\.20\+neoforge\-mc1\.21\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
 - [Create: Power Grid](https://www.curseforge.com/projects/1321420) [0\.5\.5\.1] by patryk3211, Da\-Negy, rvndm, casvara
+- [Create: Power Loader](https://modrinth.com/mod/wPQ6GgFE) [2\.0\.4\-mc1\.21\.1] by Lysine
 - [Create: Solar Powered](https://www.curseforge.com/projects/1498600) [1\.2\.7] by HachiroUwU
 - [Create: Steam 'n' Rails 1\.21\.1](https://modrinth.com/mod/L3Jv0QZI) [0\.2\.0\-beta\.2\+neoforge\-mc1\.21\.1] by PoppyBlossom, Chameleon538, gblfxt
 - [Create: The Factory Must Grow](https://www.curseforge.com/projects/693815) [1\.2\.0] by DrMangoTea, Pepa, Luna
@@ -178,7 +179,6 @@ I have no idea how I missed that feature.
 - [Just Hammers](https://modrinth.com/mod/edU0NbZZ) [21\.1\.4] by ErrorMikey
 - [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [NrSebcsG]
 - [KubeJS](https://modrinth.com/mod/umyGl7zF) [2101\.7\.2\-build\.348] by latvian\.dev
-- [KubeJS Offline \(NeoForge\)](https://modrinth.com/mod/7I1fu1km) [5\.2\.0] by ILIKEPIEFOO2
 - [Light Overlay](https://www.curseforge.com/projects/325492) [12\.0\.0] by shedaniel
 - [Lithium](https://modrinth.com/mod/gvQqBUqZ) [0\.15\.3\+mc1\.21\.1] by 2No2Name, JellySquid
 - [Lithostitched](https://www.curseforge.com/projects/936015) [1\.5\.2] by Apollo
@@ -197,6 +197,7 @@ I have no idea how I missed that feature.
 - [Mekanism](https://modrinth.com/mod/Ce6I4WUE) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [Mekanism Covers](https://modrinth.com/mod/E3sGVcD8) [1\.3\-BETA\+1\.21] by D4rkness\_King
 - [Mekanism: Generators](https://modrinth.com/mod/OFVYKsAk) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
+- [Mekanism: Tools](https://modrinth.com/mod/tqQpq1lt) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [MetalBarrels](https://modrinth.com/mod/Zdp9LMYf) [7] by Tfarcenim
 - [MidnightLib](https://www.curseforge.com/projects/488090) [1\.9\.2] by TeamMidnightDust, Motschen
 - [Mob Catcher](https://www.curseforge.com/projects/498389) [1\.5\.4] by Kevin Pugh
@@ -234,7 +235,6 @@ I have no idea how I missed that feature.
 - [Potentials](https://www.curseforge.com/projects/1165185) [0\.7\.1] by Fej1Fun
 - [Powah](https://modrinth.com/mod/KZO4S4DO) [6\.2\.8] by owmii,Technici4n,shartte
 - [PrickleMC](https://modrinth.com/mod/aaRl8GiW) [21\.1\.11] by Darkhax
-- [ProbeJS](https://www.curseforge.com/projects/585406) [7\.7\.2] by Prunoideae
 - [Productive Bees](https://modrinth.com/mod/jH6iiqkd) [1\.21\.1\-13\.13\.0] by LobsterJonn
 - [Puzzles Lib](https://www.curseforge.com/projects/495476) [21\.1\.39] by Fuzs
 - [Quark](https://modrinth.com/mod/qnQsVE2z) [4\.1\-476] by Vazkii, WireSegal, MCVinnyq, Sully
