@@ -2,6 +2,8 @@
 This wiki will be mirrored to the wiki page on my website
 * [https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack](https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack)
 
+Current mod pack version: 0.3.0
+
 ---
 
 # Mod list
@@ -31,6 +33,7 @@ I have no idea how I missed that feature.
 
 - [3d\-Skin\-Layers](https://www.curseforge.com/projects/521480) [1\.9\.2] by tr7zw
 - [AE Omni Cells](https://modrinth.com/mod/RYE1pYyr) [1\.1\.2] by Frostbite\(Code\), MHanHanBing\(Art\)
+- [AE2 JEI Integration](https://www.curseforge.com/projects/1074338) [1\.2\.1] by Tamaized, mezz
 - [AE2WTLib](https://modrinth.com/mod/pNabrMMw) [19\.4\.1] by mari\_023, Ridanisaurus
 - [Additional Lights](https://www.curseforge.com/projects/384991) [2\.1\.10] by mgen256
 - [Advanced Backups](https://modrinth.com/mod/Jrmoreqs) [3\.7\.1] by Heather White
@@ -40,6 +43,7 @@ I have no idea how I missed that feature.
 - [AllTheCompressed](https://www.curseforge.com/projects/514045) [4\.4\.0] by Pdiddy973
 - [AmbientEnvironment](https://www.curseforge.com/projects/320163) [18\.0\.0\.2] by Jaredlll08
 - [AmbientSounds](https://www.curseforge.com/projects/254284) [6\.3\.1] by CreativeMD, AriaFreeze
+- [Apothic Spawners](https://www.curseforge.com/projects/986583) [1\.3\.4] by Shadows\_of\_Fire
 - [AppleSkin](https://www.curseforge.com/projects/248787) [3\.0\.7\+mc1\.21] by squeek
 - [Applied Energistics 2](https://modrinth.com/mod/XxWD5pD3) [19\.2\.17] by Team AppliedEnergistics
 - [Aquaculture 2](https://www.curseforge.com/projects/60028) [2\.7\.16] by Shadowclaimer, Girafi
@@ -65,6 +69,7 @@ I have no idea how I missed that feature.
 - [CCSecureBoot](https://modrinth.com/mod/8S3qbPSr) [1\.0\.2] by JackMacWindows
 - [Cable Tiers](https://modrinth.com/mod/UsLNxQgK) [1\.21\.1\-0\.6\.11] by Ultramega
 - [Chat Heads](https://modrinth.com/mod/Wb5oqrBJ) [0\.15\.1] by dzwdz, Fourmisain
+- [Chat Tools](https://modrinth.com/mod/pbnlOdwp) [2\.4\.2\.2] by 70CentsApple
 - [ChatNotify](https://modrinth.com/mod/Iudurxl8) [2\.6\.6\+1\.21\.1] by NotRyken
 - [Chipped](https://www.curseforge.com/projects/456956) [4\.0\.2] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat
 - [ChoiceTheorem's Overhauled Village](https://www.curseforge.com/projects/623908) [3\.6\.0] by ChoiceTheorem
@@ -72,6 +77,7 @@ I have no idea how I missed that feature.
 - [Classic Peripherals](https://modrinth.com/mod/F0AMrDjl) [0\.3\.1] by AlexDevs
 - [Cloth Config v15 API](https://www.curseforge.com/projects/348521) [15\.0\.140] by shedaniel
 - [Clumps](https://www.curseforge.com/projects/256717) [19\.0\.0\.1] by Jared
+- [CodeChicken Lib](https://modrinth.com/mod/2gq0ALnz) [4\.6\.1\.526] by ChickenBones, covers1624
 - [Collective](https://modrinth.com/mod/e0M1UDsY) [8\.17] by Rick South
 - [Configured](https://www.curseforge.com/projects/457570) [2\.6\.3] by MrCrayfish
 - [Controllable](https://www.curseforge.com/projects/317269) [0\.25\.4] by MrCrayfish
@@ -89,6 +95,7 @@ I have no idea how I missed that feature.
 - [Create Hypertube](https://modrinth.com/mod/ATDdrG1y) [0\.4\.0\-COMPAT] by Rok
 - [Create Railways Navigator](https://modrinth.com/mod/Dq3STxps) [1\.21\.1\-beta\-0\.9\.0\-C6] by MrJulsen
 - [Create Simple Generator](https://www.curseforge.com/projects/1236032) [1\.0\.8\-1\.21\.1] by LD\_Anvil
+- [Create Slice & Dice](https://www.curseforge.com/projects/659674) [4\.2\.4] by possible\_triangle
 - [Create Track Map](https://modrinth.com/mod/NHRXB9Bi) [2\.1] by LittleChaSiu, AyOhEe
 - [Create cobblestone](https://modrinth.com/mod/ihpnEd80) [1\.4\.9\+neoforge\-1\.21\.1\-130] by MrStickyPiston
 - [Create: Additional Logistics](https://modrinth.com/mod/CZaz7aje) [1\.4\.5] by Khloe Leclair
@@ -109,8 +116,10 @@ I have no idea how I missed that feature.
 - [Create: more features](https://modrinth.com/mod/bx3EyygU) [0\.8\.0] by Daniil\_White, Tamlighter
 - [Create\_Better\_Villagers](https://modrinth.com/mod/kS90mr4y) [1\.3\.0] by Reggarf aka Anoop Singh
 - [CreativeCore](https://www.curseforge.com/projects/257814) [2\.13\.20] by CreativeMD
+- [Creeper Overhaul](https://www.curseforge.com/projects/561625) [4\.0\.6] by Artist/Creator \- Joosh, Dev \- ThatGravyBoat
 - [Crops Love Rain](https://modrinth.com/mod/cRci7UZp) [3\.2\.1] by ThePoultryMan
 - [Cubes Without Borders](https://modrinth.com/mod/ETlrkaYF) [3\.0\.0\+mc1\.21] by Kir\_Antipov
+- [Cucumber Library](https://www.curseforge.com/projects/272335) [8\.0\.16] by BlakeBr0
 - [Curios API](https://www.curseforge.com/projects/309927) [9\.5\.1\+1\.21\.1] by C4
 - [DarkUtilities](https://modrinth.com/mod/CkqTAIaP) [21\.1\.1] by Darkhax
 - [Default Options](https://modrinth.com/mod/WEg59z5b) [21\.1\.5] by BlayTheNinth
@@ -131,11 +140,15 @@ I have no idea how I missed that feature.
 - [Ecliptic Seasons](https://www.curseforge.com/projects/1118306) [0\.12\.5\.4] by joe\_vettek\(jianzoushihu\), Sam\_Chai, RoitoLeonine
 - [Ecliptic Seasons \- Regions Unexplored](https://www.curseforge.com/projects/1353228) [1\.0] by joe\_vettek\(jianzoushihu\)
 - [Ecliptic Seasons: MultiMod Patch](https://www.curseforge.com/projects/1316748) [0\.21\.0\.1] by joe\_vettek\(jianzoushihu\)
+- [EdivadLib](https://www.curseforge.com/projects/638508) [3\.0\.0] by Edivad99
 - [Ender IO](https://modrinth.com/mod/49ZofO4f) [8\.2\.6\-beta] by CrazyPants, tterrag, HenryLoenwind, MatthiasM, CyanideX, EpicSquid, Rover656, HypherionSA, liliandev, Ferri\_Arnus, dphaldes
+- [EnderStorage](https://modrinth.com/mod/BbrHg80P) [2\.13\.0\.191] by ChickenBones, covers1624
+- [EnderTanks](https://modrinth.com/mod/zZwEA08D) [1\.21\.1\-1\.0] by ShetiPhian, Artwork: Fruzstrated
 - [Energy Meter](https://modrinth.com/mod/MbejSZ2E) [1\.21\.1\-0\.4\.0] by Almost Reliable
 - [EntityCulling](https://www.curseforge.com/projects/448233) [1\.9\.4] by tr7zw
 - [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude
 - [Extra Disks](https://modrinth.com/mod/Tlo2tahX) [1\.21\.1\-4\.0\.14] by MelanX
+- [ExtraStorage](https://www.curseforge.com/projects/410168) [5\.0\.9] by Edivad99
 - [Extreme Reactors](https://modrinth.com/mod/idkvShUy) [1\.21\.1\-2\.4\.9] by ZeroNoRyouki
 - [Extreme Sound Muffler](https://modrinth.com/mod/5IIKsxiL) [3\.56] by LeoBeliik
 - [FTB Chunks](https://www.curseforge.com/projects/314906) [2101\.1\.14] by FTB Team
@@ -152,6 +165,7 @@ I have no idea how I missed that feature.
 - [FastFurnace](https://www.curseforge.com/projects/299540) [9\.0\.1] by Shadows\_of\_Fire
 - [Faster Ladder Climbing](https://modrinth.com/mod/ylYAPOKe) [0\.2\.14] by JaSpr, forkbomb
 - [Ferrite Core](https://www.curseforge.com/projects/429235) [7\.0\.2] by malte0811
+- [Flux Networks](https://www.curseforge.com/projects/248020) [8\.0\.0] by Sonar Sonic, BloCamLimb
 - [Followers Teleport Too](https://modrinth.com/mod/E5YVNsbH) [2\.7] by Rick South
 - [Forge Config API Port](https://modrinth.com/mod/ohNO6lps) [21\.1\.6] by Fuzs
 - [Framework](https://www.curseforge.com/projects/549225) [0\.13\.11] by MrCrayfish
@@ -165,6 +179,7 @@ I have no idea how I missed that feature.
 - [GuideME](https://modrinth.com/mod/Ck4E7v7R) [21\.1\.15] by shartte
 - [HammerLib](https://modrinth.com/mod/PlkSuVtM) [21\.0\.14] by Zeitheron
 - [Hide Experimental Warning](https://modrinth.com/mod/Rm4OOdHd) [1\.2] by Rick South
+- [Hostile Neural Networks](https://www.curseforge.com/projects/552574) [6\.3\.0] by Shadows\_of\_Fire
 - [ImmediatelyFast](https://www.curseforge.com/projects/686911) [1\.6\.8\+1\.21\.1] by RK\_01
 - [Infinite Trading](https://modrinth.com/mod/U3eoZT3o) [4\.6] by Rick South
 - [Inventory Profiles Next](https://www.curseforge.com/projects/495267) [2\.2\.1] by Mirinimi
@@ -172,17 +187,21 @@ I have no idea how I missed that feature.
 - [Iris](https://www.curseforge.com/projects/455508) [1\.8\.12\-snapshot\+mc1\.21\.1\-local] by coderbot, IMS212
 - [Iron Chests](https://www.curseforge.com/projects/228756) [1\.21\-neoforge\-16\.0\.7] by cpw, alexbegt, progwml6
 - [Iron Furnaces](https://modrinth.com/mod/yPlaLxD1) [4\.3\.2] by Qelifern \(pizzaatime\), XenoMustache
+- [Iron Jetpacks](https://www.curseforge.com/projects/284497) [8\.0\.11] by BlakeBr0
 - [Iron Ladders](https://modrinth.com/mod/tWPvfGAB) [3\.0\.01] by Nine
 - [JEI Integration Reborn](https://modrinth.com/mod/hh0hqGM2) [1\.0\.2] by Error1015
 - [Jade](https://modrinth.com/mod/nvQzSEkH) [15\.10\.5\+neoforge] by Snownee
 - [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [19\.27\.0\.340] by mezz
+- [Just Enough Resources](https://www.curseforge.com/projects/240630) [1\.6\.0\.17] by way2muchnoise
 - [Just Hammers](https://modrinth.com/mod/edU0NbZZ) [21\.1\.4] by ErrorMikey
 - [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [NrSebcsG]
 - [KubeJS](https://modrinth.com/mod/umyGl7zF) [2101\.7\.2\-build\.348] by latvian\.dev
+- [KubeJS Offline \(NeoForge\)](https://modrinth.com/mod/7I1fu1km) [5\.2\.0] by ILIKEPIEFOO2
 - [Light Overlay](https://www.curseforge.com/projects/325492) [12\.0\.0] by shedaniel
 - [Lithium](https://modrinth.com/mod/gvQqBUqZ) [0\.15\.3\+mc1\.21\.1] by 2No2Name, JellySquid
 - [Lithostitched](https://www.curseforge.com/projects/936015) [1\.5\.2] by Apollo
 - [Load My F\*\*\*ing Tags](https://modrinth.com/mod/67kVxsaO) [1\.1\.1\+1\.21\.9] by Blodhgarm
+- [Longer Chat History](https://modrinth.com/mod/f4P7fNKN) [1\.7] by Golem
 - [Lootr](https://modrinth.com/mod/EltpO5cN) [1\.21\.1\-1\.11\.37\.118] by Noobanidus
 - [Macaw's Bridges](https://modrinth.com/mod/GURcjz8O) [3\.1\.2] by Sketch Macaw & Peachy Macaw
 - [Macaw's Doors](https://modrinth.com/mod/kNxa8z3e) [1\.1\.5] by Sketch Macaw & Sketch Peachy
@@ -194,15 +213,16 @@ I have no idea how I missed that feature.
 - [Macaw's Roofs](https://modrinth.com/mod/B8jaH3P1) [2\.3\.2] by Sketch Macaw & Sketch Peachy
 - [Macaw's Stairs and Balconies](https://modrinth.com/mod/iP3wH1ha) [1\.0\.2] by Sketch Macaw & Sketch Peachy
 - [Macaw's Trapdoors](https://modrinth.com/mod/n2fvCDlM) [1\.1\.5] by Sketch Macaw & Peachy Macaw
+- [McJtyLib](https://modrinth.com/mod/1Zu0uTEE) [1\.21\-9\.0\.20] by McJty
 - [Mekanism](https://modrinth.com/mod/Ce6I4WUE) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [Mekanism Covers](https://modrinth.com/mod/E3sGVcD8) [1\.3\-BETA\+1\.21] by D4rkness\_King
 - [Mekanism: Generators](https://modrinth.com/mod/OFVYKsAk) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
-- [Mekanism: Tools](https://modrinth.com/mod/tqQpq1lt) [10\.7\.19] by Aidancbrady, Thommy101, Thiakil, pupnewfster, dizzyd
 - [MetalBarrels](https://modrinth.com/mod/Zdp9LMYf) [7] by Tfarcenim
 - [MidnightLib](https://www.curseforge.com/projects/488090) [1\.9\.2] by TeamMidnightDust, Motschen
 - [Mob Catcher](https://www.curseforge.com/projects/498389) [1\.5\.4] by Kevin Pugh
 - [Mob Grinding Utils](https://www.curseforge.com/projects/254241) [1\.1\.10\+mc1\.21\.1] by vadis365, flanks255
 - [ModernFix](https://www.curseforge.com/projects/790626) [5\.25\.1\+mc1\.21\.1] by embeddedt
+- [Modular Routers](https://www.curseforge.com/projects/250294) [13\.2\.4] by Des Herriott
 - [Moog's Structure Lib](https://www.curseforge.com/projects/1337167) [1\.1\.0\-1\.21\-1\.21\.1] by FinnDog
 - [MoogsEndStructures](https://www.curseforge.com/projects/892382) [2\.0\.0] by FinnDog
 - [Moonlight Lib](https://www.curseforge.com/projects/499980) [1\.21\-2\.29\.32] by MehVahdJukaar
@@ -214,12 +234,15 @@ I have no idea how I missed that feature.
 - [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/projects/897116) [1\.0\.22] by MrCrayfish
 - [Multi\-Piston](https://www.curseforge.com/projects/303278) [1\.2\.58\-1\.21\.1] by Let's Dev Together Team
 - [Mysterious Mountain Lib](https://www.curseforge.com/projects/368098) [1\.2\.15\-1\.21\.1] by Syameimaru Zheng
-- [Name Tag \(Crafting\)](https://modrinth.com/mod/EYCl3WzU) [1\-v\.1\.1\.0] by Jodek
+- [Mystical Agradditions](https://www.curseforge.com/projects/256247) [8\.0\.13] by BlakeBr0
+- [Mystical Agriculture](https://www.curseforge.com/projects/246640) [8\.0\.26] by BlakeBr0
+- [Mystical Customization](https://www.curseforge.com/projects/280441) [6\.0\.2] by BlakeBr0
 - [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) [1\.21\.1\-3\.4\.0\-neoforge] by ChaosTheDude
 - [NetherPortalFix](https://modrinth.com/mod/nPZr02ET) [21\.1\.1] by BlayTheNinth
 - [No Chat Reports](https://www.curseforge.com/projects/634062) [1\.21\.1\-v2\.9\.1] by Aizistral
 - [No Chat Restrictions](https://www.curseforge.com/projects/1442925) [1\.21\.11\-v1\.0\.0] by Aizistral
 - [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+1\.21\.1] by Fudge
+- [Not Enough Wands](https://www.curseforge.com/projects/235595) [1\.21\-7\.0\.3] by McJty, romelo333
 - [Nyf's Spiders](https://www.curseforge.com/projects/686058) [2\.3\.2] by Nyfaria
 - [Ok Zoomer](https://www.curseforge.com/projects/354047) [10\.0\.0\-beta\.13] by Ennui Langeweile and Up
 - [OpenLoader](https://modrinth.com/mod/KwWsINvD) [21\.1\.5] by Darkhax
@@ -235,9 +258,14 @@ I have no idea how I missed that feature.
 - [Potentials](https://www.curseforge.com/projects/1165185) [0\.7\.1] by Fej1Fun
 - [Powah](https://modrinth.com/mod/KZO4S4DO) [6\.2\.8] by owmii,Technici4n,shartte
 - [PrickleMC](https://modrinth.com/mod/aaRl8GiW) [21\.1\.11] by Darkhax
+- [ProbeJS](https://www.curseforge.com/projects/585406) [7\.7\.2] by Prunoideae
 - [Productive Bees](https://modrinth.com/mod/jH6iiqkd) [1\.21\.1\-13\.13\.0] by LobsterJonn
 - [Puzzles Lib](https://www.curseforge.com/projects/495476) [21\.1\.39] by Fuzs
+- [Pylons](https://www.curseforge.com/projects/518211) [5\.4\.2]
 - [Quark](https://modrinth.com/mod/qnQsVE2z) [4\.1\-476] by Vazkii, WireSegal, MCVinnyq, Sully
+- [RFToolsBase](https://modrinth.com/mod/hIO8IsD8) [1\.21\-6\.0\.10] by McJty
+- [RFToolsDimensions](https://modrinth.com/mod/N4D9AicU) [1\.21\-12\.0\.3] by McJty
+- [RFToolsUtility](https://modrinth.com/mod/7n3HbHSE) [1\.21\-7\.0\.11] by McJty
 - [RSInfinityBooster](https://modrinth.com/mod/Sjzdj2cy) [1\.21\.1\-1\.0\.0\.48] by Hexeption
 - [Railcraft Reborn](https://modrinth.com/mod/rO6kKst6) [1\.2\.10] by Sm0keySa1m0n, Edivad99
 - [Rechiseled](https://modrinth.com/mod/B0g2vT6l) [1\.2\.4] by SuperMartijn642
@@ -250,15 +278,19 @@ I have no idea how I missed that feature.
 - [Refined Storage \- Quartz Arsenal](https://modrinth.com/mod/gnwGOmBf) [1\.0\.6] by Refined Mods
 - [Regions Unexplored](https://www.curseforge.com/projects/659110) [0\.5\.6\.1] by UHQ\_Games, KirboSoftware
 - [Regions Unexplored: Expansion](https://www.curseforge.com/projects/1287739) [1\.0\.1] by DropoutGuy
+- [Reliquary Reincarnations](https://www.curseforge.com/projects/241319) [2\.0\.70] by P3pp3rF1y
 - [Resourceful Lib](https://www.curseforge.com/projects/570073) [3\.0\.12] by ThatGravyBoat, Epic\_Oreo
+- [Resourcefulconfig](https://www.curseforge.com/projects/714059) [3\.0\.11]
 - [Rhino](https://modrinth.com/mod/sk9knFPE) [2101\.2\.7\-build\.81] by latvian\.dev, Mozilla
 - [Sable](https://modrinth.com/mod/T9PomCSv) [1\.2\.2] by RyanHCode
 - [Saturn](https://modrinth.com/mod/2eT495vq) [0\.1\.5] by AbdElAziz
 - [Screenshot Viewer](https://modrinth.com/mod/laNoi025) [1\.3\.4] by LGatodu47
 - [Searchables](https://modrinth.com/mod/fuuu3xnx) [1\.0\.2] by Jaredlll08
 - [SecurityCraft](https://modrinth.com/mod/v8jzRtAt) [1\.10\.1] by Geforce132, bl4ckscor3, Redstone\_Dubstep
+- [ShetiPhianCore](https://modrinth.com/mod/oX7uP2kS) [1\.21\.1\-1\.1] by ShetiPhian, Artwork: Fruzstrated
 - [SignCopy](https://modrinth.com/mod/cK4nxndh) [2\.0\.2\+1\.21] by NotRyken
 - [Simple Belts](https://www.curseforge.com/projects/1292980) [0\.2\.2] by Me\!
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [1\.21\.1\-2\.6\.17] by Max Henkel
 - [Sit](https://modrinth.com/mod/VKXzIykF) [1\.4] by bl4ckscor3
 - [Snad](https://modrinth.com/mod/z2LdIAgk) [21\.1\.1] by RoBrit
 - [Sodium](https://www.curseforge.com/projects/394468) [0\.6\.13\+mc1\.21\.1] by JellySquid \(jellysquid3\), IMS212
@@ -325,7 +357,6 @@ I have no idea how I missed that feature.
 - [craftingrecipeexporter](https://www.curseforge.com/projects/1194641) [1\.0\.0]
 - [e4mc](https://modrinth.com/mod/qANg5Jrr) [6\.1\.0] by skyevg
 - [iChunUtil](https://modrinth.com/mod/W6ROj0Hl) [1\.0\.3] by iChun
-- kotlinforforge\-5\.10\.0\-all
 - [libIPN](https://www.curseforge.com/projects/679177) [6\.6\.1] by Mirinimi
 
 - [no attack cooldown \- damage delay](https://www.curseforge.com/projects/981049) [9] by Quantum\_mutnauQ
