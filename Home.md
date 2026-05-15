@@ -2,7 +2,7 @@
 This wiki will be mirrored to the wiki page on my website
 * [https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack](https://wiki.kelsoncraft.net/en/minecraft/modpacks/new_neoforge_121_pack)
 
-Current mod pack version: 0.3.0
+Current mod pack version: 0.3.1
 
 ---
 
